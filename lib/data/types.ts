@@ -32,6 +32,28 @@ export type FixtureStage =
 
 export type FixtureStatus = "scheduled" | "live" | "finished";
 
+export interface ArchivedGoal {
+  teamId: number;
+  name: string;
+  /** Minuto tal como lo publica la fuente, por ejemplo "45+3" o "106". */
+  minute: string;
+  penalty: boolean;
+  ownGoal: boolean;
+}
+
+/**
+ * Detalle del resultado real de un partido del archivo (Mundial terminado).
+ * homeGoals/awayGoals del Fixture incluyen la prorroga, no los penaltis.
+ */
+export interface FixtureResultDetail {
+  decidedBy: "regular" | "extra_time" | "penalties";
+  /** Marcador al final de los 90 minutos (base para evaluar el 1X2). */
+  regularTime: { home: number; away: number };
+  penalties: { home: number; away: number } | null;
+  winnerTeamId: number | null;
+  goals: ArchivedGoal[];
+}
+
 export interface Fixture {
   id: number;
   apiFootballId: number | null;
@@ -46,6 +68,21 @@ export interface Fixture {
   homeGoals: number | null;
   awayGoals: number | null;
   updatedAt: string | null;
+  /** Solo en el archivo final (lib/data/archive). */
+  result?: FixtureResultDetail | null;
+}
+
+/** Version compacta de una prediccion guardada, para el historico. */
+export interface PredictionHistoryEntry {
+  fixtureId: number;
+  createdAt: string;
+  lambdaHome: number;
+  lambdaAway: number;
+  homeWin: number;
+  draw: number;
+  awayWin: number;
+  bttsYes: number;
+  over25: number;
 }
 
 export interface Player {

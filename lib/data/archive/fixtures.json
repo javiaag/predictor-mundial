@@ -1,0 +1,4866 @@
+[
+  {
+    "id": 1,
+    "apiFootballId": 1489369,
+    "stage": "group",
+    "groupName": "A",
+    "matchday": 1,
+    "homeTeamId": 1,
+    "awayTeamId": 2,
+    "venue": "Estadio Azteca, Mexico City",
+    "kickoffAt": "2026-06-11T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 1,
+      "goals": [
+        {
+          "teamId": 1,
+          "name": "Julián Quiñones",
+          "minute": "9",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 1,
+          "name": "Raúl Jiménez",
+          "minute": "67",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "apiFootballId": 1538999,
+    "stage": "group",
+    "groupName": "A",
+    "matchday": 1,
+    "homeTeamId": 3,
+    "awayTeamId": 4,
+    "venue": "Estadio Akron, Guadalajara",
+    "kickoffAt": "2026-06-12T02:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 3,
+      "goals": [
+        {
+          "teamId": 3,
+          "name": "Hwang In-Beom",
+          "minute": "67",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 3,
+          "name": "Oh Hyeon-Gyu",
+          "minute": "80",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 4,
+          "name": "Ladislav Krejcí",
+          "minute": "59",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "apiFootballId": 1539010,
+    "stage": "group",
+    "groupName": "A",
+    "matchday": 2,
+    "homeTeamId": 4,
+    "awayTeamId": 1,
+    "venue": "Estadio Azteca, Mexico City",
+    "kickoffAt": "2026-06-25T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": 1,
+      "goals": [
+        {
+          "teamId": 1,
+          "name": "Mateo Chávez",
+          "minute": "55",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 1,
+          "name": "Julián Quiñones",
+          "minute": "61",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 1,
+          "name": "Álvaro Fidalgo",
+          "minute": "90+4",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "apiFootballId": 1489407,
+    "stage": "group",
+    "groupName": "A",
+    "matchday": 2,
+    "homeTeamId": 2,
+    "awayTeamId": 3,
+    "venue": "Estadio BBVA, Monterrey",
+    "kickoffAt": "2026-06-25T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 2,
+      "goals": [
+        {
+          "teamId": 2,
+          "name": "Thapelo Maseko",
+          "minute": "63",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "apiFootballId": 1489388,
+    "stage": "group",
+    "groupName": "A",
+    "matchday": 3,
+    "homeTeamId": 1,
+    "awayTeamId": 3,
+    "venue": "Estadio Akron, Guadalajara",
+    "kickoffAt": "2026-06-19T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 1,
+      "goals": [
+        {
+          "teamId": 1,
+          "name": "Luis Romo",
+          "minute": "50",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "apiFootballId": 1539004,
+    "stage": "group",
+    "groupName": "A",
+    "matchday": 3,
+    "homeTeamId": 4,
+    "awayTeamId": 2,
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "kickoffAt": "2026-06-18T16:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 4,
+          "name": "Michal Sadílek",
+          "minute": "6",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 2,
+          "name": "Teboho Mokoena",
+          "minute": "83",
+          "penalty": true,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "apiFootballId": 1539005,
+    "stage": "group",
+    "groupName": "B",
+    "matchday": 1,
+    "homeTeamId": 8,
+    "awayTeamId": 6,
+    "venue": "SoFi Stadium, Los Angeles",
+    "kickoffAt": "2026-06-18T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 4,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 8,
+      "goals": [
+        {
+          "teamId": 8,
+          "name": "Johan Manzambi",
+          "minute": "74",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 8,
+          "name": "Rubén Vargas",
+          "minute": "84",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 8,
+          "name": "Johan Manzambi",
+          "minute": "90",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 8,
+          "name": "Granit Xhaka",
+          "minute": "90+7",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 6,
+          "name": "Ermin Mahmic",
+          "minute": "90+3",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "apiFootballId": 1489387,
+    "stage": "group",
+    "groupName": "B",
+    "matchday": 1,
+    "homeTeamId": 5,
+    "awayTeamId": 7,
+    "venue": "BC Place, Vancouver",
+    "kickoffAt": "2026-06-18T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 6,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 5,
+      "goals": [
+        {
+          "teamId": 5,
+          "name": "Cyle Larin",
+          "minute": "16",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 5,
+          "name": "Jonathan David",
+          "minute": "29",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 5,
+          "name": "Jonathan David",
+          "minute": "45+3",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 5,
+          "name": "Nathan Saliba",
+          "minute": "64",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 5,
+          "name": "Mohamed Manai",
+          "minute": "75",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 5,
+          "name": "Jonathan David",
+          "minute": "90+2",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "apiFootballId": 1489373,
+    "stage": "group",
+    "groupName": "B",
+    "matchday": 2,
+    "homeTeamId": 7,
+    "awayTeamId": 8,
+    "venue": "Levi's Stadium, San Francisco Bay Area",
+    "kickoffAt": "2026-06-13T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 7,
+          "name": "Miro Muheim",
+          "minute": "90+4",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 8,
+          "name": "Breel Embolo",
+          "minute": "17",
+          "penalty": true,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "apiFootballId": 1539000,
+    "stage": "group",
+    "groupName": "B",
+    "matchday": 2,
+    "homeTeamId": 5,
+    "awayTeamId": 6,
+    "venue": "BMO Field, Toronto",
+    "kickoffAt": "2026-06-12T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 5,
+          "name": "Cyle Larin",
+          "minute": "78",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 6,
+          "name": "Jovo Lukić",
+          "minute": "21",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "apiFootballId": 1489408,
+    "stage": "group",
+    "groupName": "B",
+    "matchday": 3,
+    "homeTeamId": 8,
+    "awayTeamId": 5,
+    "venue": "BC Place, Vancouver",
+    "kickoffAt": "2026-06-24T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 8,
+      "goals": [
+        {
+          "teamId": 8,
+          "name": "Rubén Vargas",
+          "minute": "46",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 8,
+          "name": "Johan Manzambi",
+          "minute": "57",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 5,
+          "name": "Promise David",
+          "minute": "76",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "apiFootballId": 1539009,
+    "stage": "group",
+    "groupName": "B",
+    "matchday": 3,
+    "homeTeamId": 6,
+    "awayTeamId": 7,
+    "venue": "Lumen Field, Seattle",
+    "kickoffAt": "2026-06-24T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 6,
+      "goals": [
+        {
+          "teamId": 6,
+          "name": "Kerim Alajbegovic",
+          "minute": "29",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 6,
+          "name": "Mahmoud Abunada",
+          "minute": "34",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 6,
+          "name": "Ermin Mahmic",
+          "minute": "80",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 7,
+          "name": "Hassan Al-Haydos",
+          "minute": "42",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "apiFootballId": 1489389,
+    "stage": "group",
+    "groupName": "C",
+    "matchday": 1,
+    "homeTeamId": 9,
+    "awayTeamId": 11,
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "kickoffAt": "2026-06-20T00:30:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 9,
+      "goals": [
+        {
+          "teamId": 9,
+          "name": "Matheus Cunha",
+          "minute": "23",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 9,
+          "name": "Matheus Cunha",
+          "minute": "36",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 9,
+          "name": "Vinícius Júnior",
+          "minute": "45+3",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "apiFootballId": 1489390,
+    "stage": "group",
+    "groupName": "C",
+    "matchday": 1,
+    "homeTeamId": 12,
+    "awayTeamId": 10,
+    "venue": "Gillette Stadium, Boston",
+    "kickoffAt": "2026-06-19T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 10,
+      "goals": [
+        {
+          "teamId": 10,
+          "name": "Ismael Saibari",
+          "minute": "2",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "apiFootballId": 1489406,
+    "stage": "group",
+    "groupName": "C",
+    "matchday": 2,
+    "homeTeamId": 12,
+    "awayTeamId": 9,
+    "venue": "Hard Rock Stadium, Miami",
+    "kickoffAt": "2026-06-24T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": 9,
+      "goals": [
+        {
+          "teamId": 9,
+          "name": "Vinícius Júnior",
+          "minute": "7",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 9,
+          "name": "Vinícius Júnior",
+          "minute": "45+3",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 9,
+          "name": "Matheus Cunha",
+          "minute": "60",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "apiFootballId": 1489405,
+    "stage": "group",
+    "groupName": "C",
+    "matchday": 2,
+    "homeTeamId": 10,
+    "awayTeamId": 11,
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "kickoffAt": "2026-06-24T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 4,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 10,
+      "goals": [
+        {
+          "teamId": 10,
+          "name": "Achraf Hakimi",
+          "minute": "39",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 10,
+          "name": "Ismael Saibari",
+          "minute": "45+1",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 10,
+          "name": "Soufiane Rahimi",
+          "minute": "78",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 10,
+          "name": "Gessime Yassine",
+          "minute": "89",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 11,
+          "name": "Yassine Bounou",
+          "minute": "10",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 11,
+          "name": "Wilson Isidor",
+          "minute": "43",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "apiFootballId": 1489371,
+    "stage": "group",
+    "groupName": "C",
+    "matchday": 3,
+    "homeTeamId": 9,
+    "awayTeamId": 10,
+    "venue": "MetLife Stadium, New York New Jersey",
+    "kickoffAt": "2026-06-13T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 9,
+          "name": "Vinícius Júnior",
+          "minute": "32",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 10,
+          "name": "Ismael Saibari",
+          "minute": "21",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "apiFootballId": 1489372,
+    "stage": "group",
+    "groupName": "C",
+    "matchday": 3,
+    "homeTeamId": 11,
+    "awayTeamId": 12,
+    "venue": "Gillette Stadium, Boston",
+    "kickoffAt": "2026-06-14T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 12,
+      "goals": [
+        {
+          "teamId": 12,
+          "name": "John McGinn",
+          "minute": "28",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "apiFootballId": 1489370,
+    "stage": "group",
+    "groupName": "D",
+    "matchday": 1,
+    "homeTeamId": 13,
+    "awayTeamId": 14,
+    "venue": "SoFi Stadium, Los Angeles",
+    "kickoffAt": "2026-06-13T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 4,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 13,
+      "goals": [
+        {
+          "teamId": 13,
+          "name": "Damian Bobadilla",
+          "minute": "7",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 13,
+          "name": "Folarin Balogun",
+          "minute": "31",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 13,
+          "name": "Folarin Balogun",
+          "minute": "45+5",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 13,
+          "name": "Giovanni Reyna",
+          "minute": "90+8",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 14,
+          "name": "Mauricio",
+          "minute": "73",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "apiFootballId": 1539001,
+    "stage": "group",
+    "groupName": "D",
+    "matchday": 1,
+    "homeTeamId": 15,
+    "awayTeamId": 16,
+    "venue": "BC Place, Vancouver",
+    "kickoffAt": "2026-06-14T04:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 15,
+      "goals": [
+        {
+          "teamId": 15,
+          "name": "Nestory Irankunda",
+          "minute": "27",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 15,
+          "name": "Connor Metcalfe",
+          "minute": "75",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "apiFootballId": 1539012,
+    "stage": "group",
+    "groupName": "D",
+    "matchday": 2,
+    "homeTeamId": 16,
+    "awayTeamId": 13,
+    "venue": "SoFi Stadium, Los Angeles",
+    "kickoffAt": "2026-06-26T02:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 16,
+      "goals": [
+        {
+          "teamId": 16,
+          "name": "Arda Güler",
+          "minute": "10",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 16,
+          "name": "Baris Alper Yilmaz",
+          "minute": "31",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 16,
+          "name": "Kaan Ayhan",
+          "minute": "90+8",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 13,
+          "name": "Auston Trusty",
+          "minute": "3",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 13,
+          "name": "Sebastian Berhalter",
+          "minute": "49",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "apiFootballId": 1489411,
+    "stage": "group",
+    "groupName": "D",
+    "matchday": 2,
+    "homeTeamId": 14,
+    "awayTeamId": 15,
+    "venue": "Levi's Stadium, San Francisco Bay Area",
+    "kickoffAt": "2026-06-26T02:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": []
+    }
+  },
+  {
+    "id": 23,
+    "apiFootballId": 1489391,
+    "stage": "group",
+    "groupName": "D",
+    "matchday": 3,
+    "homeTeamId": 13,
+    "awayTeamId": 15,
+    "venue": "Lumen Field, Seattle",
+    "kickoffAt": "2026-06-19T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 13,
+      "goals": [
+        {
+          "teamId": 13,
+          "name": "Cameron Burgess",
+          "minute": "11",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 13,
+          "name": "Alex Freeman",
+          "minute": "43",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "apiFootballId": 1539006,
+    "stage": "group",
+    "groupName": "D",
+    "matchday": 3,
+    "homeTeamId": 16,
+    "awayTeamId": 14,
+    "venue": "Levi's Stadium, San Francisco Bay Area",
+    "kickoffAt": "2026-06-20T03:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 14,
+      "goals": [
+        {
+          "teamId": 14,
+          "name": "Matías Galarza",
+          "minute": "2",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "apiFootballId": 1489374,
+    "stage": "group",
+    "groupName": "E",
+    "matchday": 1,
+    "homeTeamId": 17,
+    "awayTeamId": 18,
+    "venue": "NRG Stadium, Houston",
+    "kickoffAt": "2026-06-14T17:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 7,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 17,
+      "goals": [
+        {
+          "teamId": 17,
+          "name": "Felix Nmecha",
+          "minute": "6",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 17,
+          "name": "Nico Schlotterbeck",
+          "minute": "38",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 17,
+          "name": "Kai Havertz",
+          "minute": "45+5",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 17,
+          "name": "Jamal Musiala",
+          "minute": "47",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 17,
+          "name": "Nathaniel Brown",
+          "minute": "68",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 17,
+          "name": "Deniz Undav",
+          "minute": "78",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 17,
+          "name": "Kai Havertz",
+          "minute": "88",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 18,
+          "name": "Livano Comenencia",
+          "minute": "21",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "apiFootballId": 1489375,
+    "stage": "group",
+    "groupName": "E",
+    "matchday": 1,
+    "homeTeamId": 19,
+    "awayTeamId": 20,
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "kickoffAt": "2026-06-14T23:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 19,
+      "goals": [
+        {
+          "teamId": 19,
+          "name": "Amad Diallo",
+          "minute": "90",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "apiFootballId": 1489393,
+    "stage": "group",
+    "groupName": "E",
+    "matchday": 2,
+    "homeTeamId": 17,
+    "awayTeamId": 19,
+    "venue": "BMO Field, Toronto",
+    "kickoffAt": "2026-06-20T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 17,
+      "goals": [
+        {
+          "teamId": 17,
+          "name": "Deniz Undav",
+          "minute": "68",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 17,
+          "name": "Deniz Undav",
+          "minute": "90+4",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 19,
+          "name": "Franck Kessié",
+          "minute": "30",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "apiFootballId": 1489392,
+    "stage": "group",
+    "groupName": "E",
+    "matchday": 2,
+    "homeTeamId": 20,
+    "awayTeamId": 18,
+    "venue": "Arrowhead Stadium, Kansas City",
+    "kickoffAt": "2026-06-21T00:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": []
+    }
+  },
+  {
+    "id": 29,
+    "apiFootballId": 1489410,
+    "stage": "group",
+    "groupName": "E",
+    "matchday": 3,
+    "homeTeamId": 20,
+    "awayTeamId": 17,
+    "venue": "MetLife Stadium, New York New Jersey",
+    "kickoffAt": "2026-06-25T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 20,
+      "goals": [
+        {
+          "teamId": 20,
+          "name": "Nilson Angulo",
+          "minute": "9",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 20,
+          "name": "Gonzalo Plata",
+          "minute": "77",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 17,
+          "name": "Leroy Sané",
+          "minute": "2",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "apiFootballId": 1489409,
+    "stage": "group",
+    "groupName": "E",
+    "matchday": 3,
+    "homeTeamId": 18,
+    "awayTeamId": 19,
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "kickoffAt": "2026-06-25T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 19,
+      "goals": [
+        {
+          "teamId": 19,
+          "name": "Nicolas Pépé",
+          "minute": "7",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 19,
+          "name": "Nicolas Pépé",
+          "minute": "64",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "apiFootballId": 1489412,
+    "stage": "group",
+    "groupName": "F",
+    "matchday": 1,
+    "homeTeamId": 24,
+    "awayTeamId": 21,
+    "venue": "Arrowhead Stadium, Kansas City",
+    "kickoffAt": "2026-06-25T23:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": 21,
+      "goals": [
+        {
+          "teamId": 24,
+          "name": "Hazem Mastouri",
+          "minute": "54",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 21,
+          "name": "Ellyes Skhiri",
+          "minute": "3",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 21,
+          "name": "Brian Brobbey",
+          "minute": "7",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 21,
+          "name": "Jan Paul van Hecke",
+          "minute": "62",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "apiFootballId": 1539011,
+    "stage": "group",
+    "groupName": "F",
+    "matchday": 1,
+    "homeTeamId": 22,
+    "awayTeamId": 23,
+    "venue": "AT&T Stadium, Dallas",
+    "kickoffAt": "2026-06-25T23:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 22,
+          "name": "Daizen Maeda",
+          "minute": "56",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 23,
+          "name": "Anthony Elanga",
+          "minute": "62",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "apiFootballId": 1539007,
+    "stage": "group",
+    "groupName": "F",
+    "matchday": 2,
+    "homeTeamId": 21,
+    "awayTeamId": 23,
+    "venue": "NRG Stadium, Houston",
+    "kickoffAt": "2026-06-20T17:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 5,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 21,
+      "goals": [
+        {
+          "teamId": 21,
+          "name": "Brian Brobbey",
+          "minute": "5",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 21,
+          "name": "Brian Brobbey",
+          "minute": "17",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 21,
+          "name": "Cody Gakpo",
+          "minute": "47",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 21,
+          "name": "Cody Gakpo",
+          "minute": "54",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 21,
+          "name": "Crysencio Summerville",
+          "minute": "89",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 23,
+          "name": "Anthony Elanga",
+          "minute": "59",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "apiFootballId": 1489394,
+    "stage": "group",
+    "groupName": "F",
+    "matchday": 2,
+    "homeTeamId": 24,
+    "awayTeamId": 22,
+    "venue": "Estadio BBVA, Monterrey",
+    "kickoffAt": "2026-06-21T04:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 4
+      },
+      "penalties": null,
+      "winnerTeamId": 22,
+      "goals": [
+        {
+          "teamId": 22,
+          "name": "Daichi Kamada",
+          "minute": "4",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 22,
+          "name": "Ayase Ueda",
+          "minute": "31",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 22,
+          "name": "Junya Ito",
+          "minute": "69",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 22,
+          "name": "Ayase Ueda",
+          "minute": "83",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "apiFootballId": 1489376,
+    "stage": "group",
+    "groupName": "F",
+    "matchday": 3,
+    "homeTeamId": 21,
+    "awayTeamId": 22,
+    "venue": "AT&T Stadium, Dallas",
+    "kickoffAt": "2026-06-14T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 21,
+          "name": "Virgil van Dijk",
+          "minute": "51",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 21,
+          "name": "Crysencio Summerville",
+          "minute": "64",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 22,
+          "name": "Keito Nakamura",
+          "minute": "57",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 22,
+          "name": "Daichi Kamada",
+          "minute": "88",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "apiFootballId": 1539002,
+    "stage": "group",
+    "groupName": "F",
+    "matchday": 3,
+    "homeTeamId": 23,
+    "awayTeamId": 24,
+    "venue": "Estadio BBVA, Monterrey",
+    "kickoffAt": "2026-06-15T02:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 5,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 23,
+      "goals": [
+        {
+          "teamId": 23,
+          "name": "Yasin Ayari",
+          "minute": "7",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 23,
+          "name": "Alexander Isak",
+          "minute": "30",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 23,
+          "name": "Viktor Gyökeres",
+          "minute": "59",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 23,
+          "name": "Mattias Svanberg",
+          "minute": "84",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 23,
+          "name": "Yasin Ayari",
+          "minute": "90+6",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 24,
+          "name": "Omar Rekik",
+          "minute": "43",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "apiFootballId": 1489415,
+    "stage": "group",
+    "groupName": "G",
+    "matchday": 1,
+    "homeTeamId": 28,
+    "awayTeamId": 25,
+    "venue": "BC Place, Vancouver",
+    "kickoffAt": "2026-06-27T03:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 5,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 5
+      },
+      "penalties": null,
+      "winnerTeamId": 25,
+      "goals": [
+        {
+          "teamId": 28,
+          "name": "Elijah Just",
+          "minute": "84",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Leandro Trossard",
+          "minute": "28",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Leandro Trossard",
+          "minute": "50",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Kevin De Bruyne",
+          "minute": "66",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Romelu Lukaku",
+          "minute": "86",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Alexis Saelemaekers",
+          "minute": "90+4",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "apiFootballId": 1489414,
+    "stage": "group",
+    "groupName": "G",
+    "matchday": 1,
+    "homeTeamId": 26,
+    "awayTeamId": 27,
+    "venue": "Lumen Field, Seattle",
+    "kickoffAt": "2026-06-27T03:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 26,
+          "name": "Mahmoud Saber",
+          "minute": "5",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 27,
+          "name": "Ramin Rezaeian",
+          "minute": "14",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "apiFootballId": 1489377,
+    "stage": "group",
+    "groupName": "G",
+    "matchday": 2,
+    "homeTeamId": 25,
+    "awayTeamId": 26,
+    "venue": "Lumen Field, Seattle",
+    "kickoffAt": "2026-06-15T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 25,
+          "name": "Mohamed Hany",
+          "minute": "66",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 26,
+          "name": "Emam Ashour",
+          "minute": "19",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "apiFootballId": 1489378,
+    "stage": "group",
+    "groupName": "G",
+    "matchday": 2,
+    "homeTeamId": 27,
+    "awayTeamId": 28,
+    "venue": "SoFi Stadium, Los Angeles",
+    "kickoffAt": "2026-06-16T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 27,
+          "name": "Ramin Rezaeian",
+          "minute": "32",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 27,
+          "name": "Mohammad Mohebbi",
+          "minute": "64",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 28,
+          "name": "Elijah Just",
+          "minute": "7",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 28,
+          "name": "Elijah Just",
+          "minute": "54",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "apiFootballId": 1489395,
+    "stage": "group",
+    "groupName": "G",
+    "matchday": 3,
+    "homeTeamId": 25,
+    "awayTeamId": 27,
+    "venue": "SoFi Stadium, Los Angeles",
+    "kickoffAt": "2026-06-21T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": []
+    }
+  },
+  {
+    "id": 42,
+    "apiFootballId": 1489396,
+    "stage": "group",
+    "groupName": "G",
+    "matchday": 3,
+    "homeTeamId": 28,
+    "awayTeamId": 26,
+    "venue": "BC Place, Vancouver",
+    "kickoffAt": "2026-06-22T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": 26,
+      "goals": [
+        {
+          "teamId": 28,
+          "name": "Finn Surman",
+          "minute": "15",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 26,
+          "name": "Mostafa Zico",
+          "minute": "58",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 26,
+          "name": "Mohamed Salah",
+          "minute": "67",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 26,
+          "name": "Trézéguet",
+          "minute": "82",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "apiFootballId": 1489380,
+    "stage": "group",
+    "groupName": "H",
+    "matchday": 1,
+    "homeTeamId": 29,
+    "awayTeamId": 30,
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "kickoffAt": "2026-06-15T16:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": []
+    }
+  },
+  {
+    "id": 44,
+    "apiFootballId": 1489379,
+    "stage": "group",
+    "groupName": "H",
+    "matchday": 1,
+    "homeTeamId": 31,
+    "awayTeamId": 32,
+    "venue": "Hard Rock Stadium, Miami",
+    "kickoffAt": "2026-06-15T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 31,
+          "name": "Abdulelah Al-Amri",
+          "minute": "41",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 32,
+          "name": "Maxi Araújo",
+          "minute": "80",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "apiFootballId": 1489397,
+    "stage": "group",
+    "groupName": "H",
+    "matchday": 2,
+    "homeTeamId": 29,
+    "awayTeamId": 31,
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "kickoffAt": "2026-06-21T16:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 4,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 29,
+      "goals": [
+        {
+          "teamId": 29,
+          "name": "Lamine Yamal",
+          "minute": "10",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 29,
+          "name": "Mikel Oyarzabal",
+          "minute": "21",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 29,
+          "name": "Mikel Oyarzabal",
+          "minute": "24",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 29,
+          "name": "Hassan Al-Tambakti",
+          "minute": "49",
+          "penalty": false,
+          "ownGoal": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "apiFootballId": 1489398,
+    "stage": "group",
+    "groupName": "H",
+    "matchday": 2,
+    "homeTeamId": 32,
+    "awayTeamId": 30,
+    "venue": "Hard Rock Stadium, Miami",
+    "kickoffAt": "2026-06-21T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 32,
+          "name": "Maxi Araújo",
+          "minute": "44",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 32,
+          "name": "Agustín Cano",
+          "minute": "45+6",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 30,
+          "name": "Kevin Pina",
+          "minute": "21",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 30,
+          "name": "Hélio Varela",
+          "minute": "61",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "apiFootballId": 1489417,
+    "stage": "group",
+    "groupName": "H",
+    "matchday": 3,
+    "homeTeamId": 32,
+    "awayTeamId": 29,
+    "venue": "Estadio Akron, Guadalajara",
+    "kickoffAt": "2026-06-27T00:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 29,
+      "goals": [
+        {
+          "teamId": 29,
+          "name": "Álex Baena",
+          "minute": "42",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "apiFootballId": 1489413,
+    "stage": "group",
+    "groupName": "H",
+    "matchday": 3,
+    "homeTeamId": 30,
+    "awayTeamId": 31,
+    "venue": "NRG Stadium, Houston",
+    "kickoffAt": "2026-06-27T00:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": []
+    }
+  },
+  {
+    "id": 49,
+    "apiFootballId": 1539017,
+    "stage": "group",
+    "groupName": "I",
+    "matchday": 1,
+    "homeTeamId": 33,
+    "awayTeamId": 35,
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "kickoffAt": "2026-06-22T21:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 33,
+      "goals": [
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "14",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "54",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Ousmane Dembélé",
+          "minute": "66",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "apiFootballId": 1489401,
+    "stage": "group",
+    "groupName": "I",
+    "matchday": 1,
+    "homeTeamId": 36,
+    "awayTeamId": 34,
+    "venue": "MetLife Stadium, New York New Jersey",
+    "kickoffAt": "2026-06-23T00:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 36,
+      "goals": [
+        {
+          "teamId": 36,
+          "name": "Marcus Holmgren Pedersen",
+          "minute": "43",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Erling Haaland",
+          "minute": "48",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Erling Haaland",
+          "minute": "58",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Ismaïla Sarr",
+          "minute": "53",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Ismaïla Sarr",
+          "minute": "90+3",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "apiFootballId": 1489416,
+    "stage": "group",
+    "groupName": "I",
+    "matchday": 2,
+    "homeTeamId": 36,
+    "awayTeamId": 33,
+    "venue": "Gillette Stadium, Boston",
+    "kickoffAt": "2026-06-26T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 4
+      },
+      "penalties": null,
+      "winnerTeamId": 33,
+      "goals": [
+        {
+          "teamId": 36,
+          "name": "Thelo Aasgaard",
+          "minute": "21",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Ousmane Dembélé",
+          "minute": "7",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Ousmane Dembélé",
+          "minute": "20",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Ousmane Dembélé",
+          "minute": "32",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Désiré Doué",
+          "minute": "90+4",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "apiFootballId": 1539074,
+    "stage": "group",
+    "groupName": "I",
+    "matchday": 2,
+    "homeTeamId": 34,
+    "awayTeamId": 35,
+    "venue": "BMO Field, Toronto",
+    "kickoffAt": "2026-06-26T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 5,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 34,
+      "goals": [
+        {
+          "teamId": 34,
+          "name": "Habib Diarra",
+          "minute": "4",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Ismaïla Sarr",
+          "minute": "56",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Pape Gueye",
+          "minute": "59",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Pape Gueye",
+          "minute": "71",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Iliman Ndiaye",
+          "minute": "82",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "apiFootballId": 1489383,
+    "stage": "group",
+    "groupName": "I",
+    "matchday": 3,
+    "homeTeamId": 33,
+    "awayTeamId": 34,
+    "venue": "MetLife Stadium, New York New Jersey",
+    "kickoffAt": "2026-06-16T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 33,
+      "goals": [
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "66",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Bradley Barcola",
+          "minute": "82",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "90+6",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Ibrahim Mbaye",
+          "minute": "90+5",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "apiFootballId": 1539016,
+    "stage": "group",
+    "groupName": "I",
+    "matchday": 3,
+    "homeTeamId": 35,
+    "awayTeamId": 36,
+    "venue": "Gillette Stadium, Boston",
+    "kickoffAt": "2026-06-16T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 4
+      },
+      "penalties": null,
+      "winnerTeamId": 36,
+      "goals": [
+        {
+          "teamId": 35,
+          "name": "Aymen Hussein",
+          "minute": "39",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Erling Haaland",
+          "minute": "29",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Erling Haaland",
+          "minute": "43",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Leo Østigard",
+          "minute": "76",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Aymen Hussein",
+          "minute": "90+6",
+          "penalty": false,
+          "ownGoal": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "apiFootballId": 1489421,
+    "stage": "group",
+    "groupName": "J",
+    "matchday": 1,
+    "homeTeamId": 40,
+    "awayTeamId": 37,
+    "venue": "AT&T Stadium, Dallas",
+    "kickoffAt": "2026-06-28T02:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": 37,
+      "goals": [
+        {
+          "teamId": 40,
+          "name": "Mousa Al-Tamari",
+          "minute": "55",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Giovani Lo Celso",
+          "minute": "19",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lautaro Martínez",
+          "minute": "31",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lionel Messi",
+          "minute": "80",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "apiFootballId": 1489418,
+    "stage": "group",
+    "groupName": "J",
+    "matchday": 1,
+    "homeTeamId": 38,
+    "awayTeamId": 39,
+    "venue": "Arrowhead Stadium, Kansas City",
+    "kickoffAt": "2026-06-28T02:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 38,
+          "name": "Rafik Belghali",
+          "minute": "45",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 38,
+          "name": "Riyad Mahrez",
+          "minute": "60",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 38,
+          "name": "Riyad Mahrez",
+          "minute": "90+3",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 39,
+          "name": "Marko Arnautovic",
+          "minute": "28",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 39,
+          "name": "Marcel Sabitzer",
+          "minute": "55",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 39,
+          "name": "Sasa Kalajdzic",
+          "minute": "90+6",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "apiFootballId": 1489381,
+    "stage": "group",
+    "groupName": "J",
+    "matchday": 2,
+    "homeTeamId": 37,
+    "awayTeamId": 38,
+    "venue": "Arrowhead Stadium, Kansas City",
+    "kickoffAt": "2026-06-17T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 37,
+      "goals": [
+        {
+          "teamId": 37,
+          "name": "Lionel Messi",
+          "minute": "17",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lionel Messi",
+          "minute": "60",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lionel Messi",
+          "minute": "76",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "apiFootballId": 1489382,
+    "stage": "group",
+    "groupName": "J",
+    "matchday": 2,
+    "homeTeamId": 39,
+    "awayTeamId": 40,
+    "venue": "Levi's Stadium, San Francisco Bay Area",
+    "kickoffAt": "2026-06-17T04:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 39,
+      "goals": [
+        {
+          "teamId": 39,
+          "name": "Romano Schmid",
+          "minute": "21",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 39,
+          "name": "Yazan Al-Arab",
+          "minute": "76",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 39,
+          "name": "Marko Arnautovic",
+          "minute": "90+12",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 40,
+          "name": "Ali Olwan",
+          "minute": "50",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "apiFootballId": 1489399,
+    "stage": "group",
+    "groupName": "J",
+    "matchday": 3,
+    "homeTeamId": 37,
+    "awayTeamId": 39,
+    "venue": "AT&T Stadium, Dallas",
+    "kickoffAt": "2026-06-22T17:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 37,
+      "goals": [
+        {
+          "teamId": 37,
+          "name": "Lionel Messi",
+          "minute": "38",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lionel Messi",
+          "minute": "90+5",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "apiFootballId": 1489400,
+    "stage": "group",
+    "groupName": "J",
+    "matchday": 3,
+    "homeTeamId": 40,
+    "awayTeamId": 38,
+    "venue": "Levi's Stadium, San Francisco Bay Area",
+    "kickoffAt": "2026-06-23T03:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 38,
+      "goals": [
+        {
+          "teamId": 40,
+          "name": "Nizar Al-Rashdan",
+          "minute": "36",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 38,
+          "name": "Nadhir Benbouali",
+          "minute": "69",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 38,
+          "name": "Amine Gouiri",
+          "minute": "82",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "apiFootballId": 1489404,
+    "stage": "group",
+    "groupName": "K",
+    "matchday": 1,
+    "homeTeamId": 41,
+    "awayTeamId": 43,
+    "venue": "NRG Stadium, Houston",
+    "kickoffAt": "2026-06-23T17:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 5,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 41,
+      "goals": [
+        {
+          "teamId": 41,
+          "name": "Cristiano Ronaldo",
+          "minute": "6",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 41,
+          "name": "Nuno Mendes",
+          "minute": "17",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 41,
+          "name": "Cristiano Ronaldo",
+          "minute": "39",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 41,
+          "name": "Abduvohid Nematov",
+          "minute": "60",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 41,
+          "name": "Rafael Leão",
+          "minute": "87",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "apiFootballId": 1539008,
+    "stage": "group",
+    "groupName": "K",
+    "matchday": 1,
+    "homeTeamId": 44,
+    "awayTeamId": 42,
+    "venue": "Estadio Akron, Guadalajara",
+    "kickoffAt": "2026-06-24T02:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 44,
+      "goals": [
+        {
+          "teamId": 44,
+          "name": "Daniel Muñoz",
+          "minute": "76",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "apiFootballId": 1539003,
+    "stage": "group",
+    "groupName": "K",
+    "matchday": 2,
+    "homeTeamId": 41,
+    "awayTeamId": 42,
+    "venue": "NRG Stadium, Houston",
+    "kickoffAt": "2026-06-17T17:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": [
+        {
+          "teamId": 41,
+          "name": "João Neves",
+          "minute": "6",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 42,
+          "name": "Yoane Wissa",
+          "minute": "45+5",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "apiFootballId": 1489386,
+    "stage": "group",
+    "groupName": "K",
+    "matchday": 2,
+    "homeTeamId": 43,
+    "awayTeamId": 44,
+    "venue": "Estadio Azteca, Mexico City",
+    "kickoffAt": "2026-06-18T02:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": 44,
+      "goals": [
+        {
+          "teamId": 43,
+          "name": "Abbosbek Fayzullaev",
+          "minute": "60",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 44,
+          "name": "Daniel Muñoz",
+          "minute": "40",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 44,
+          "name": "Luis Díaz",
+          "minute": "65",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 44,
+          "name": "Jáminton Campaz",
+          "minute": "90+9",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "apiFootballId": 1489419,
+    "stage": "group",
+    "groupName": "K",
+    "matchday": 3,
+    "homeTeamId": 44,
+    "awayTeamId": 41,
+    "venue": "Hard Rock Stadium, Miami",
+    "kickoffAt": "2026-06-27T23:30:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": []
+    }
+  },
+  {
+    "id": 66,
+    "apiFootballId": 1539013,
+    "stage": "group",
+    "groupName": "K",
+    "matchday": 3,
+    "homeTeamId": 42,
+    "awayTeamId": 43,
+    "venue": "Mercedes-Benz Stadium, Atlanta",
+    "kickoffAt": "2026-06-27T23:30:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 42,
+      "goals": [
+        {
+          "teamId": 42,
+          "name": "Yoane Wissa",
+          "minute": "68",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 42,
+          "name": "Fiston Mayele",
+          "minute": "78",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 42,
+          "name": "Yoane Wissa",
+          "minute": "90+1",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 43,
+          "name": "Eldor Shomurodov",
+          "minute": "10",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "apiFootballId": 1489402,
+    "stage": "group",
+    "groupName": "L",
+    "matchday": 1,
+    "homeTeamId": 45,
+    "awayTeamId": 47,
+    "venue": "Gillette Stadium, Boston",
+    "kickoffAt": "2026-06-23T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": null,
+      "goals": []
+    }
+  },
+  {
+    "id": 68,
+    "apiFootballId": 1489403,
+    "stage": "group",
+    "groupName": "L",
+    "matchday": 1,
+    "homeTeamId": 48,
+    "awayTeamId": 46,
+    "venue": "BMO Field, Toronto",
+    "kickoffAt": "2026-06-23T23:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 46,
+      "goals": [
+        {
+          "teamId": 46,
+          "name": "Ante Budimir",
+          "minute": "54",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "apiFootballId": 1489422,
+    "stage": "group",
+    "groupName": "L",
+    "matchday": 2,
+    "homeTeamId": 48,
+    "awayTeamId": 45,
+    "venue": "MetLife Stadium, New York New Jersey",
+    "kickoffAt": "2026-06-27T21:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 45,
+      "goals": [
+        {
+          "teamId": 45,
+          "name": "Jude Bellingham",
+          "minute": "62",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Harry Kane",
+          "minute": "67",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "apiFootballId": 1489420,
+    "stage": "group",
+    "groupName": "L",
+    "matchday": 2,
+    "homeTeamId": 46,
+    "awayTeamId": 47,
+    "venue": "Lincoln Financial Field, Philadelphia",
+    "kickoffAt": "2026-06-27T21:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 46,
+      "goals": [
+        {
+          "teamId": 46,
+          "name": "Petar Sucic",
+          "minute": "31",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 46,
+          "name": "Nikola Vlasic",
+          "minute": "83",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 47,
+          "name": "Derrick Luckassen",
+          "minute": "73",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "apiFootballId": 1489384,
+    "stage": "group",
+    "groupName": "L",
+    "matchday": 3,
+    "homeTeamId": 45,
+    "awayTeamId": 46,
+    "venue": "AT&T Stadium, Dallas",
+    "kickoffAt": "2026-06-17T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 4,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 45,
+      "goals": [
+        {
+          "teamId": 45,
+          "name": "Harry Kane",
+          "minute": "12",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Harry Kane",
+          "minute": "42",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Jude Bellingham",
+          "minute": "47",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Marcus Rashford",
+          "minute": "85",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 46,
+          "name": "Martin Baturina",
+          "minute": "36",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 46,
+          "name": "Petar Musa",
+          "minute": "45+5",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "apiFootballId": 1489385,
+    "stage": "group",
+    "groupName": "L",
+    "matchday": 3,
+    "homeTeamId": 47,
+    "awayTeamId": 48,
+    "venue": "BMO Field, Toronto",
+    "kickoffAt": "2026-06-17T23:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 47,
+      "goals": [
+        {
+          "teamId": 47,
+          "name": "Caleb Yirenkyi",
+          "minute": "90+5",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 2,
+    "awayTeamId": 5,
+    "venue": "Los Angeles (Inglewood)",
+    "kickoffAt": "2026-06-28T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 5,
+      "goals": [
+        {
+          "teamId": 5,
+          "name": "Stephan Eustáquio",
+          "minute": "90+2",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 17,
+    "awayTeamId": 14,
+    "venue": "Boston (Foxborough)",
+    "kickoffAt": "2026-06-29T20:30:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "penalties",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": {
+        "home": 3,
+        "away": 4
+      },
+      "winnerTeamId": 14,
+      "goals": [
+        {
+          "teamId": 17,
+          "name": "Kai Havertz",
+          "minute": "54",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 14,
+          "name": "Julio Enciso",
+          "minute": "42",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 21,
+    "awayTeamId": 10,
+    "venue": "Monterrey (Guadalupe)",
+    "kickoffAt": "2026-06-30T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "penalties",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": {
+        "home": 2,
+        "away": 3
+      },
+      "winnerTeamId": 10,
+      "goals": [
+        {
+          "teamId": 21,
+          "name": "Cody Gakpo",
+          "minute": "72",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 10,
+          "name": "Issa Diop",
+          "minute": "90+1",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 9,
+    "awayTeamId": 22,
+    "venue": "Houston",
+    "kickoffAt": "2026-06-29T17:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 9,
+      "goals": [
+        {
+          "teamId": 9,
+          "name": "Casemiro",
+          "minute": "56",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 9,
+          "name": "Gabriel Martinelli",
+          "minute": "90+5",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 22,
+          "name": "Kaishu Sano",
+          "minute": "29",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 33,
+    "awayTeamId": 23,
+    "venue": "New York/New Jersey (East Rutherford)",
+    "kickoffAt": "2026-06-30T21:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 33,
+      "goals": [
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "45",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Bradley Barcola",
+          "minute": "53",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "74",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 19,
+    "awayTeamId": 36,
+    "venue": "Dallas (Arlington)",
+    "kickoffAt": "2026-06-30T17:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 36,
+      "goals": [
+        {
+          "teamId": 19,
+          "name": "Amad Diallo",
+          "minute": "74",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Antonio Nusa",
+          "minute": "39",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Erling Haaland",
+          "minute": "86",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 1,
+    "awayTeamId": 20,
+    "venue": "Mexico City",
+    "kickoffAt": "2026-07-01T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 1,
+      "goals": [
+        {
+          "teamId": 1,
+          "name": "Julián Quiñones",
+          "minute": "31",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 1,
+          "name": "Raúl Jiménez",
+          "minute": "45+1",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 45,
+    "awayTeamId": 42,
+    "venue": "Atlanta",
+    "kickoffAt": "2026-07-01T16:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 45,
+      "goals": [
+        {
+          "teamId": 45,
+          "name": "Harry Kane",
+          "minute": "75",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Harry Kane",
+          "minute": "86",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 42,
+          "name": "Brian Cipenga",
+          "minute": "7",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 13,
+    "awayTeamId": 6,
+    "venue": "San Francisco Bay Area (Santa Clara)",
+    "kickoffAt": "2026-07-02T00:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 13,
+      "goals": [
+        {
+          "teamId": 13,
+          "name": "Folarin Balogun",
+          "minute": "45",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 13,
+          "name": "Malik Tillman",
+          "minute": "82",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 25,
+    "awayTeamId": 34,
+    "venue": "Seattle",
+    "kickoffAt": "2026-07-01T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "extra_time",
+      "regularTime": {
+        "home": 2,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 25,
+      "goals": [
+        {
+          "teamId": 25,
+          "name": "Romelu Lukaku",
+          "minute": "86",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Youri Tielemans",
+          "minute": "89",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Youri Tielemans",
+          "minute": "120+5",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Habib Diarra",
+          "minute": "25",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 34,
+          "name": "Ismaïla Sarr",
+          "minute": "51",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 41,
+    "awayTeamId": 46,
+    "venue": "Toronto",
+    "kickoffAt": "2026-07-02T23:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 41,
+      "goals": [
+        {
+          "teamId": 41,
+          "name": "Cristiano Ronaldo",
+          "minute": "68",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 41,
+          "name": "Gonçalo Ramos",
+          "minute": "90+4",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 46,
+          "name": "Ivan Perisic",
+          "minute": "53",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 29,
+    "awayTeamId": 39,
+    "venue": "Los Angeles (Inglewood)",
+    "kickoffAt": "2026-07-02T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 29,
+      "goals": [
+        {
+          "teamId": 29,
+          "name": "Mikel Oyarzabal",
+          "minute": "36",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 29,
+          "name": "Pedro Porro",
+          "minute": "66",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 29,
+          "name": "Mikel Oyarzabal",
+          "minute": "89",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 8,
+    "awayTeamId": 38,
+    "venue": "Vancouver",
+    "kickoffAt": "2026-07-03T03:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 8,
+      "goals": [
+        {
+          "teamId": 8,
+          "name": "Breel Embolo",
+          "minute": "10",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 8,
+          "name": "Dan Ndoye",
+          "minute": "46",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 37,
+    "awayTeamId": 30,
+    "venue": "Miami (Miami Gardens)",
+    "kickoffAt": "2026-07-03T22:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "extra_time",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 37,
+      "goals": [
+        {
+          "teamId": 37,
+          "name": "Lionel Messi",
+          "minute": "29",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lisandro Martínez",
+          "minute": "92",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Diney Borges",
+          "minute": "111",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 30,
+          "name": "Deroy Duarte",
+          "minute": "59",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 30,
+          "name": "Sidny Lopes Cabral",
+          "minute": "103",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 44,
+    "awayTeamId": 47,
+    "venue": "Kansas City",
+    "kickoffAt": "2026-07-04T01:30:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 44,
+      "goals": [
+        {
+          "teamId": 44,
+          "name": "Jhon Arias",
+          "minute": "14",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "apiFootballId": null,
+    "stage": "round_of_32",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 15,
+    "awayTeamId": 26,
+    "venue": "Dallas (Arlington)",
+    "kickoffAt": "2026-07-03T18:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "penalties",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": {
+        "home": 2,
+        "away": 4
+      },
+      "winnerTeamId": 26,
+      "goals": [
+        {
+          "teamId": 15,
+          "name": "Mohamed Hany",
+          "minute": "55",
+          "penalty": false,
+          "ownGoal": true
+        },
+        {
+          "teamId": 26,
+          "name": "Emam Ashour",
+          "minute": "13",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "apiFootballId": null,
+    "stage": "round_of_16",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 14,
+    "awayTeamId": 33,
+    "venue": "Philadelphia",
+    "kickoffAt": "2026-07-04T21:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 33,
+      "goals": [
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "70",
+          "penalty": true,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "apiFootballId": null,
+    "stage": "round_of_16",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 5,
+    "awayTeamId": 10,
+    "venue": "Houston",
+    "kickoffAt": "2026-07-04T17:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": 10,
+      "goals": [
+        {
+          "teamId": 10,
+          "name": "Azzedine Ounahi",
+          "minute": "50",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 10,
+          "name": "Azzedine Ounahi",
+          "minute": "82",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 10,
+          "name": "Soufiane Rahimi",
+          "minute": "90+8",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "apiFootballId": null,
+    "stage": "round_of_16",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 9,
+    "awayTeamId": 36,
+    "venue": "New York/New Jersey (East Rutherford)",
+    "kickoffAt": "2026-07-05T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 36,
+      "goals": [
+        {
+          "teamId": 9,
+          "name": "Neymar",
+          "minute": "90+10",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Erling Haaland",
+          "minute": "79",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 36,
+          "name": "Erling Haaland",
+          "minute": "90",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "apiFootballId": null,
+    "stage": "round_of_16",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 1,
+    "awayTeamId": 45,
+    "venue": "Mexico City",
+    "kickoffAt": "2026-07-06T00:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 3
+      },
+      "penalties": null,
+      "winnerTeamId": 45,
+      "goals": [
+        {
+          "teamId": 1,
+          "name": "Julián Quiñones",
+          "minute": "42",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 1,
+          "name": "Raúl Jiménez",
+          "minute": "69",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Jude Bellingham",
+          "minute": "36",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Jude Bellingham",
+          "minute": "38",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Harry Kane",
+          "minute": "60",
+          "penalty": true,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "apiFootballId": null,
+    "stage": "round_of_16",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 41,
+    "awayTeamId": 29,
+    "venue": "Dallas (Arlington)",
+    "kickoffAt": "2026-07-06T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 29,
+      "goals": [
+        {
+          "teamId": 29,
+          "name": "Mikel Merino",
+          "minute": "90+1",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "apiFootballId": null,
+    "stage": "round_of_16",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 13,
+    "awayTeamId": 25,
+    "venue": "Seattle",
+    "kickoffAt": "2026-07-07T00:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 4
+      },
+      "penalties": null,
+      "winnerTeamId": 25,
+      "goals": [
+        {
+          "teamId": 13,
+          "name": "Malik Tillman",
+          "minute": "31",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Charles De Ketelaere",
+          "minute": "9",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Charles De Ketelaere",
+          "minute": "33",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Hans Vanaken",
+          "minute": "57",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Romelu Lukaku",
+          "minute": "90+3",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "apiFootballId": null,
+    "stage": "round_of_16",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 37,
+    "awayTeamId": 26,
+    "venue": "Atlanta",
+    "kickoffAt": "2026-07-07T16:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 3,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 37,
+      "goals": [
+        {
+          "teamId": 37,
+          "name": "Cristian Romero",
+          "minute": "79",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lionel Messi",
+          "minute": "83",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Enzo Fernández",
+          "minute": "90+2",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 26,
+          "name": "Yasser Ibrahim",
+          "minute": "15",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 26,
+          "name": "Mostafa Zico",
+          "minute": "67",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "apiFootballId": null,
+    "stage": "round_of_16",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 8,
+    "awayTeamId": 44,
+    "venue": "Vancouver",
+    "kickoffAt": "2026-07-07T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "penalties",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": {
+        "home": 4,
+        "away": 3
+      },
+      "winnerTeamId": 8,
+      "goals": []
+    }
+  },
+  {
+    "id": 97,
+    "apiFootballId": null,
+    "stage": "quarterfinal",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 33,
+    "awayTeamId": 10,
+    "venue": "Boston (Foxborough)",
+    "kickoffAt": "2026-07-09T20:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 33,
+      "goals": [
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "60",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Ousmane Dembélé",
+          "minute": "66",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "apiFootballId": null,
+    "stage": "quarterfinal",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 29,
+    "awayTeamId": 25,
+    "venue": "Los Angeles (Inglewood)",
+    "kickoffAt": "2026-07-10T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 2,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 29,
+      "goals": [
+        {
+          "teamId": 29,
+          "name": "Fabián Ruiz",
+          "minute": "30",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 29,
+          "name": "Mikel Merino",
+          "minute": "88",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 25,
+          "name": "Charles De Ketelaere",
+          "minute": "41",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "apiFootballId": null,
+    "stage": "quarterfinal",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 36,
+    "awayTeamId": 45,
+    "venue": "Miami (Miami Gardens)",
+    "kickoffAt": "2026-07-11T21:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "extra_time",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 45,
+      "goals": [
+        {
+          "teamId": 36,
+          "name": "Andreas Schjelderup",
+          "minute": "36",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Jude Bellingham",
+          "minute": "45+2",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Jude Bellingham",
+          "minute": "93",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "apiFootballId": null,
+    "stage": "quarterfinal",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 37,
+    "awayTeamId": 8,
+    "venue": "Kansas City",
+    "kickoffAt": "2026-07-12T01:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "extra_time",
+      "regularTime": {
+        "home": 1,
+        "away": 1
+      },
+      "penalties": null,
+      "winnerTeamId": 37,
+      "goals": [
+        {
+          "teamId": 37,
+          "name": "Alexis Mac Allister",
+          "minute": "10",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Julián Álvarez",
+          "minute": "112",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lautaro Martínez",
+          "minute": "120+1",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 8,
+          "name": "Dan Ndoye",
+          "minute": "67",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "apiFootballId": null,
+    "stage": "semifinal",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 33,
+    "awayTeamId": 29,
+    "venue": "Dallas (Arlington)",
+    "kickoffAt": "2026-07-14T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 0,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 29,
+      "goals": [
+        {
+          "teamId": 29,
+          "name": "Mikel Oyarzabal",
+          "minute": "22",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 29,
+          "name": "Pedro Porro",
+          "minute": "58",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "apiFootballId": null,
+    "stage": "semifinal",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 45,
+    "awayTeamId": 37,
+    "venue": "Atlanta",
+    "kickoffAt": "2026-07-15T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 1,
+        "away": 2
+      },
+      "penalties": null,
+      "winnerTeamId": 37,
+      "goals": [
+        {
+          "teamId": 45,
+          "name": "Anthony Gordon",
+          "minute": "55",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Enzo Fernández",
+          "minute": "86",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 37,
+          "name": "Lautaro Martínez",
+          "minute": "92",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "apiFootballId": null,
+    "stage": "third_place",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 33,
+    "awayTeamId": 45,
+    "venue": "Miami (Miami Gardens)",
+    "kickoffAt": "2026-07-18T21:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 4,
+    "awayGoals": 6,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "regular",
+      "regularTime": {
+        "home": 4,
+        "away": 6
+      },
+      "penalties": null,
+      "winnerTeamId": 45,
+      "goals": [
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "48",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Bradley Barcola",
+          "minute": "54",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Kylian Mbappé",
+          "minute": "66",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 33,
+          "name": "Ousmane Dembélé",
+          "minute": "90+6",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Declan Rice",
+          "minute": "3",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Ezri Konsa",
+          "minute": "18",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Bukayo Saka",
+          "minute": "37",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Bukayo Saka",
+          "minute": "45+1",
+          "penalty": false,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Bukayo Saka",
+          "minute": "87",
+          "penalty": true,
+          "ownGoal": false
+        },
+        {
+          "teamId": 45,
+          "name": "Jude Bellingham",
+          "minute": "90+8",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "apiFootballId": null,
+    "stage": "final",
+    "groupName": null,
+    "matchday": null,
+    "homeTeamId": 29,
+    "awayTeamId": 37,
+    "venue": "New York/New Jersey (East Rutherford)",
+    "kickoffAt": "2026-07-19T19:00:00+00:00",
+    "status": "finished",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "result": {
+      "decidedBy": "extra_time",
+      "regularTime": {
+        "home": 0,
+        "away": 0
+      },
+      "penalties": null,
+      "winnerTeamId": 29,
+      "goals": [
+        {
+          "teamId": 29,
+          "name": "Ferran Torres",
+          "minute": "106",
+          "penalty": false,
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+]

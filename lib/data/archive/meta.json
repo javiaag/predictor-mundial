@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-06T12:11:25.878Z",
+  "tournamentEnd": "2026-07-19",
+  "sources": {
+    "predictions": "SQLite local del proyecto (data/mundial.db): predicciones guardadas el 10 y 11 de junio de 2026, antes del primer partido.",
+    "results": "openfootball/worldcup.json (dominio publico): https://github.com/openfootball/worldcup.json"
+  },
+  "counts": {
+    "teams": 48,
+    "fixtures": 104,
+    "preMatchPredictions": 72,
+    "predictionHistory": 864,
+    "tournamentSnapshotRuns": 12
+  },
+  "notes": [
+    "Solo los 72 partidos de fase de grupos tienen prediccion guardada antes de jugarse.",
+    "Los 32 partidos de eliminatorias no tienen prediccion: el cuadro no se conocia al guardar.",
+    "No hay fotos de la Bota de Oro anteriores al torneo."
+  ]
+}
