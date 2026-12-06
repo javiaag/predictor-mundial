@@ -11,11 +11,9 @@ import { doubleChanceProbs } from "@/lib/model/poisson";
 import type { StoredPrediction } from "./repository";
 
 /**
- * Mapeo de filas (snake_case, tal como las devuelven better-sqlite3 y
- * @libsql/client) a los tipos de dominio (camelCase) de lib/data/types.
- * Comparten estas funciones lib/db/repository.ts (SQLite local) y
- * lib/db/turso-repository.ts (libSQL en la nube): misma forma de fila,
- * mismo mapeo.
+ * Mapeo de filas SQLite (snake_case, tal como las devuelve better-sqlite3)
+ * a los tipos de dominio (camelCase) de lib/data/types. Lo usa
+ * scripts/export-archive.ts para generar lib/data/archive/*.json.
  */
 
 export interface TeamRow {

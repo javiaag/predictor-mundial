@@ -12,12 +12,10 @@
     "cron:run": "tsx --env-file=.env.local scripts/cron.ts",
     "db:seed": "tsx --env-file=.env.local scripts/seed.ts",
     "db:update-ranks": "tsx --env-file=.env.local scripts/update-team-ranks.ts",
-    "db:export": "tsx --env-file=.env.local scripts/export-snapshot.ts",
-    "db:sync-turso": "tsx --env-file=.env.local scripts/sync-turso.ts"
+    "archive:export": "tsx --env-file-if-exists=.env.local scripts/export-archive.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
-    "@libsql/client": "^0.17.3",
     "better-sqlite3": "^12.10.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
