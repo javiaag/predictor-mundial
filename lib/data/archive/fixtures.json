@@ -12,7 +12,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -52,7 +52,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -91,7 +91,7 @@
     "apiFootballId": 1539010,
     "stage": "group",
     "groupName": "A",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 4,
     "awayTeamId": 1,
     "venue": "Estadio Azteca, Mexico City",
@@ -99,7 +99,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -138,7 +138,7 @@
     "apiFootballId": 1489407,
     "stage": "group",
     "groupName": "A",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 2,
     "awayTeamId": 3,
     "venue": "Estadio BBVA, Monterrey",
@@ -146,7 +146,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -171,7 +171,7 @@
     "apiFootballId": 1489388,
     "stage": "group",
     "groupName": "A",
-    "matchday": 3,
+    "matchday": 2,
     "homeTeamId": 1,
     "awayTeamId": 3,
     "venue": "Estadio Akron, Guadalajara",
@@ -179,7 +179,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -204,7 +204,7 @@
     "apiFootballId": 1539004,
     "stage": "group",
     "groupName": "A",
-    "matchday": 3,
+    "matchday": 2,
     "homeTeamId": 4,
     "awayTeamId": 2,
     "venue": "Mercedes-Benz Stadium, Atlanta",
@@ -212,7 +212,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -244,7 +244,7 @@
     "apiFootballId": 1539005,
     "stage": "group",
     "groupName": "B",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 8,
     "awayTeamId": 6,
     "venue": "SoFi Stadium, Los Angeles",
@@ -252,7 +252,7 @@
     "status": "finished",
     "homeGoals": 4,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -305,7 +305,7 @@
     "apiFootballId": 1489387,
     "stage": "group",
     "groupName": "B",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 5,
     "awayTeamId": 7,
     "venue": "BC Place, Vancouver",
@@ -313,7 +313,7 @@
     "status": "finished",
     "homeGoals": 6,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -373,7 +373,7 @@
     "apiFootballId": 1489373,
     "stage": "group",
     "groupName": "B",
-    "matchday": 2,
+    "matchday": 1,
     "homeTeamId": 7,
     "awayTeamId": 8,
     "venue": "Levi's Stadium, San Francisco Bay Area",
@@ -381,7 +381,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -413,7 +413,7 @@
     "apiFootballId": 1539000,
     "stage": "group",
     "groupName": "B",
-    "matchday": 2,
+    "matchday": 1,
     "homeTeamId": 5,
     "awayTeamId": 6,
     "venue": "BMO Field, Toronto",
@@ -421,7 +421,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -461,7 +461,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -508,7 +508,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -554,7 +554,7 @@
     "apiFootballId": 1489389,
     "stage": "group",
     "groupName": "C",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 9,
     "awayTeamId": 11,
     "venue": "Lincoln Financial Field, Philadelphia",
@@ -562,7 +562,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -601,7 +601,7 @@
     "apiFootballId": 1489390,
     "stage": "group",
     "groupName": "C",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 12,
     "awayTeamId": 10,
     "venue": "Gillette Stadium, Boston",
@@ -609,7 +609,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -634,7 +634,7 @@
     "apiFootballId": 1489406,
     "stage": "group",
     "groupName": "C",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 12,
     "awayTeamId": 9,
     "venue": "Hard Rock Stadium, Miami",
@@ -642,7 +642,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -681,7 +681,7 @@
     "apiFootballId": 1489405,
     "stage": "group",
     "groupName": "C",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 10,
     "awayTeamId": 11,
     "venue": "Mercedes-Benz Stadium, Atlanta",
@@ -689,7 +689,7 @@
     "status": "finished",
     "homeGoals": 4,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -749,7 +749,7 @@
     "apiFootballId": 1489371,
     "stage": "group",
     "groupName": "C",
-    "matchday": 3,
+    "matchday": 1,
     "homeTeamId": 9,
     "awayTeamId": 10,
     "venue": "MetLife Stadium, New York New Jersey",
@@ -757,7 +757,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -789,7 +789,7 @@
     "apiFootballId": 1489372,
     "stage": "group",
     "groupName": "C",
-    "matchday": 3,
+    "matchday": 1,
     "homeTeamId": 11,
     "awayTeamId": 12,
     "venue": "Gillette Stadium, Boston",
@@ -797,7 +797,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -830,7 +830,7 @@
     "status": "finished",
     "homeGoals": 4,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -891,7 +891,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -923,7 +923,7 @@
     "apiFootballId": 1539012,
     "stage": "group",
     "groupName": "D",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 16,
     "awayTeamId": 13,
     "venue": "SoFi Stadium, Los Angeles",
@@ -931,7 +931,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -984,7 +984,7 @@
     "apiFootballId": 1489411,
     "stage": "group",
     "groupName": "D",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 14,
     "awayTeamId": 15,
     "venue": "Levi's Stadium, San Francisco Bay Area",
@@ -992,7 +992,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1009,7 +1009,7 @@
     "apiFootballId": 1489391,
     "stage": "group",
     "groupName": "D",
-    "matchday": 3,
+    "matchday": 2,
     "homeTeamId": 13,
     "awayTeamId": 15,
     "venue": "Lumen Field, Seattle",
@@ -1017,7 +1017,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1049,7 +1049,7 @@
     "apiFootballId": 1539006,
     "stage": "group",
     "groupName": "D",
-    "matchday": 3,
+    "matchday": 2,
     "homeTeamId": 16,
     "awayTeamId": 14,
     "venue": "Levi's Stadium, San Francisco Bay Area",
@@ -1057,7 +1057,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1090,7 +1090,7 @@
     "status": "finished",
     "homeGoals": 7,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1172,7 +1172,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1205,7 +1205,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1252,7 +1252,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1277,7 +1277,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1324,7 +1324,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1356,7 +1356,7 @@
     "apiFootballId": 1489412,
     "stage": "group",
     "groupName": "F",
-    "matchday": 1,
+    "matchday": 3,
     "homeTeamId": 24,
     "awayTeamId": 21,
     "venue": "Arrowhead Stadium, Kansas City",
@@ -1364,7 +1364,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1410,7 +1410,7 @@
     "apiFootballId": 1539011,
     "stage": "group",
     "groupName": "F",
-    "matchday": 1,
+    "matchday": 3,
     "homeTeamId": 22,
     "awayTeamId": 23,
     "venue": "AT&T Stadium, Dallas",
@@ -1418,7 +1418,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1458,7 +1458,7 @@
     "status": "finished",
     "homeGoals": 5,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1526,7 +1526,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 4,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1572,7 +1572,7 @@
     "apiFootballId": 1489376,
     "stage": "group",
     "groupName": "F",
-    "matchday": 3,
+    "matchday": 1,
     "homeTeamId": 21,
     "awayTeamId": 22,
     "venue": "AT&T Stadium, Dallas",
@@ -1580,7 +1580,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1626,7 +1626,7 @@
     "apiFootballId": 1539002,
     "stage": "group",
     "groupName": "F",
-    "matchday": 3,
+    "matchday": 1,
     "homeTeamId": 23,
     "awayTeamId": 24,
     "venue": "Estadio BBVA, Monterrey",
@@ -1634,7 +1634,7 @@
     "status": "finished",
     "homeGoals": 5,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1694,7 +1694,7 @@
     "apiFootballId": 1489415,
     "stage": "group",
     "groupName": "G",
-    "matchday": 1,
+    "matchday": 3,
     "homeTeamId": 28,
     "awayTeamId": 25,
     "venue": "BC Place, Vancouver",
@@ -1702,7 +1702,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 5,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1762,7 +1762,7 @@
     "apiFootballId": 1489414,
     "stage": "group",
     "groupName": "G",
-    "matchday": 1,
+    "matchday": 3,
     "homeTeamId": 26,
     "awayTeamId": 27,
     "venue": "Lumen Field, Seattle",
@@ -1770,7 +1770,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1802,7 +1802,7 @@
     "apiFootballId": 1489377,
     "stage": "group",
     "groupName": "G",
-    "matchday": 2,
+    "matchday": 1,
     "homeTeamId": 25,
     "awayTeamId": 26,
     "venue": "Lumen Field, Seattle",
@@ -1810,7 +1810,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1842,7 +1842,7 @@
     "apiFootballId": 1489378,
     "stage": "group",
     "groupName": "G",
-    "matchday": 2,
+    "matchday": 1,
     "homeTeamId": 27,
     "awayTeamId": 28,
     "venue": "SoFi Stadium, Los Angeles",
@@ -1850,7 +1850,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1896,7 +1896,7 @@
     "apiFootballId": 1489395,
     "stage": "group",
     "groupName": "G",
-    "matchday": 3,
+    "matchday": 2,
     "homeTeamId": 25,
     "awayTeamId": 27,
     "venue": "SoFi Stadium, Los Angeles",
@@ -1904,7 +1904,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1921,7 +1921,7 @@
     "apiFootballId": 1489396,
     "stage": "group",
     "groupName": "G",
-    "matchday": 3,
+    "matchday": 2,
     "homeTeamId": 28,
     "awayTeamId": 26,
     "venue": "BC Place, Vancouver",
@@ -1929,7 +1929,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -1983,7 +1983,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2008,7 +2008,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2048,7 +2048,7 @@
     "status": "finished",
     "homeGoals": 4,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2102,7 +2102,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2156,7 +2156,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2189,7 +2189,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2206,7 +2206,7 @@
     "apiFootballId": 1539017,
     "stage": "group",
     "groupName": "I",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 33,
     "awayTeamId": 35,
     "venue": "Lincoln Financial Field, Philadelphia",
@@ -2214,7 +2214,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2253,7 +2253,7 @@
     "apiFootballId": 1489401,
     "stage": "group",
     "groupName": "I",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 36,
     "awayTeamId": 34,
     "venue": "MetLife Stadium, New York New Jersey",
@@ -2261,7 +2261,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2314,7 +2314,7 @@
     "apiFootballId": 1489416,
     "stage": "group",
     "groupName": "I",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 36,
     "awayTeamId": 33,
     "venue": "Gillette Stadium, Boston",
@@ -2322,7 +2322,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 4,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2375,7 +2375,7 @@
     "apiFootballId": 1539074,
     "stage": "group",
     "groupName": "I",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 34,
     "awayTeamId": 35,
     "venue": "BMO Field, Toronto",
@@ -2383,7 +2383,7 @@
     "status": "finished",
     "homeGoals": 5,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2436,7 +2436,7 @@
     "apiFootballId": 1489383,
     "stage": "group",
     "groupName": "I",
-    "matchday": 3,
+    "matchday": 1,
     "homeTeamId": 33,
     "awayTeamId": 34,
     "venue": "MetLife Stadium, New York New Jersey",
@@ -2444,7 +2444,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2490,7 +2490,7 @@
     "apiFootballId": 1539016,
     "stage": "group",
     "groupName": "I",
-    "matchday": 3,
+    "matchday": 1,
     "homeTeamId": 35,
     "awayTeamId": 36,
     "venue": "Gillette Stadium, Boston",
@@ -2498,7 +2498,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 4,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2551,7 +2551,7 @@
     "apiFootballId": 1489421,
     "stage": "group",
     "groupName": "J",
-    "matchday": 1,
+    "matchday": 3,
     "homeTeamId": 40,
     "awayTeamId": 37,
     "venue": "AT&T Stadium, Dallas",
@@ -2559,7 +2559,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2605,7 +2605,7 @@
     "apiFootballId": 1489418,
     "stage": "group",
     "groupName": "J",
-    "matchday": 1,
+    "matchday": 3,
     "homeTeamId": 38,
     "awayTeamId": 39,
     "venue": "Arrowhead Stadium, Kansas City",
@@ -2613,7 +2613,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2673,7 +2673,7 @@
     "apiFootballId": 1489381,
     "stage": "group",
     "groupName": "J",
-    "matchday": 2,
+    "matchday": 1,
     "homeTeamId": 37,
     "awayTeamId": 38,
     "venue": "Arrowhead Stadium, Kansas City",
@@ -2681,7 +2681,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2720,7 +2720,7 @@
     "apiFootballId": 1489382,
     "stage": "group",
     "groupName": "J",
-    "matchday": 2,
+    "matchday": 1,
     "homeTeamId": 39,
     "awayTeamId": 40,
     "venue": "Levi's Stadium, San Francisco Bay Area",
@@ -2728,7 +2728,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2774,7 +2774,7 @@
     "apiFootballId": 1489399,
     "stage": "group",
     "groupName": "J",
-    "matchday": 3,
+    "matchday": 2,
     "homeTeamId": 37,
     "awayTeamId": 39,
     "venue": "AT&T Stadium, Dallas",
@@ -2782,7 +2782,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2814,7 +2814,7 @@
     "apiFootballId": 1489400,
     "stage": "group",
     "groupName": "J",
-    "matchday": 3,
+    "matchday": 2,
     "homeTeamId": 40,
     "awayTeamId": 38,
     "venue": "Levi's Stadium, San Francisco Bay Area",
@@ -2822,7 +2822,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2861,7 +2861,7 @@
     "apiFootballId": 1489404,
     "stage": "group",
     "groupName": "K",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 41,
     "awayTeamId": 43,
     "venue": "NRG Stadium, Houston",
@@ -2869,7 +2869,7 @@
     "status": "finished",
     "homeGoals": 5,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2922,7 +2922,7 @@
     "apiFootballId": 1539008,
     "stage": "group",
     "groupName": "K",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 44,
     "awayTeamId": 42,
     "venue": "Estadio Akron, Guadalajara",
@@ -2930,7 +2930,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2955,7 +2955,7 @@
     "apiFootballId": 1539003,
     "stage": "group",
     "groupName": "K",
-    "matchday": 2,
+    "matchday": 1,
     "homeTeamId": 41,
     "awayTeamId": 42,
     "venue": "NRG Stadium, Houston",
@@ -2963,7 +2963,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -2995,7 +2995,7 @@
     "apiFootballId": 1489386,
     "stage": "group",
     "groupName": "K",
-    "matchday": 2,
+    "matchday": 1,
     "homeTeamId": 43,
     "awayTeamId": 44,
     "venue": "Estadio Azteca, Mexico City",
@@ -3003,7 +3003,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3057,7 +3057,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3082,7 +3082,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3128,7 +3128,7 @@
     "apiFootballId": 1489402,
     "stage": "group",
     "groupName": "L",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 45,
     "awayTeamId": 47,
     "venue": "Gillette Stadium, Boston",
@@ -3136,7 +3136,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3153,7 +3153,7 @@
     "apiFootballId": 1489403,
     "stage": "group",
     "groupName": "L",
-    "matchday": 1,
+    "matchday": 2,
     "homeTeamId": 48,
     "awayTeamId": 46,
     "venue": "BMO Field, Toronto",
@@ -3161,7 +3161,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3186,7 +3186,7 @@
     "apiFootballId": 1489422,
     "stage": "group",
     "groupName": "L",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 48,
     "awayTeamId": 45,
     "venue": "MetLife Stadium, New York New Jersey",
@@ -3194,7 +3194,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3226,7 +3226,7 @@
     "apiFootballId": 1489420,
     "stage": "group",
     "groupName": "L",
-    "matchday": 2,
+    "matchday": 3,
     "homeTeamId": 46,
     "awayTeamId": 47,
     "venue": "Lincoln Financial Field, Philadelphia",
@@ -3234,7 +3234,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3273,7 +3273,7 @@
     "apiFootballId": 1489384,
     "stage": "group",
     "groupName": "L",
-    "matchday": 3,
+    "matchday": 1,
     "homeTeamId": 45,
     "awayTeamId": 46,
     "venue": "AT&T Stadium, Dallas",
@@ -3281,7 +3281,7 @@
     "status": "finished",
     "homeGoals": 4,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3341,7 +3341,7 @@
     "apiFootballId": 1489385,
     "stage": "group",
     "groupName": "L",
-    "matchday": 3,
+    "matchday": 1,
     "homeTeamId": 47,
     "awayTeamId": 48,
     "venue": "BMO Field, Toronto",
@@ -3349,7 +3349,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3382,7 +3382,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3415,7 +3415,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "penalties",
       "regularTime": {
@@ -3458,7 +3458,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "penalties",
       "regularTime": {
@@ -3501,7 +3501,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3548,7 +3548,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3595,7 +3595,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3642,7 +3642,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3682,7 +3682,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3729,7 +3729,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3769,7 +3769,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "extra_time",
       "regularTime": {
@@ -3830,7 +3830,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3877,7 +3877,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3924,7 +3924,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -3964,7 +3964,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "extra_time",
       "regularTime": {
@@ -4025,7 +4025,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4058,7 +4058,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "penalties",
       "regularTime": {
@@ -4101,7 +4101,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4134,7 +4134,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4181,7 +4181,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4228,7 +4228,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 3,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4289,7 +4289,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4322,7 +4322,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 4,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4383,7 +4383,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4444,7 +4444,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "penalties",
       "regularTime": {
@@ -4472,7 +4472,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4512,7 +4512,7 @@
     "status": "finished",
     "homeGoals": 2,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4559,7 +4559,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "extra_time",
       "regularTime": {
@@ -4606,7 +4606,7 @@
     "status": "finished",
     "homeGoals": 3,
     "awayGoals": 1,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "extra_time",
       "regularTime": {
@@ -4660,7 +4660,7 @@
     "status": "finished",
     "homeGoals": 0,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4700,7 +4700,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 2,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4747,7 +4747,7 @@
     "status": "finished",
     "homeGoals": 4,
     "awayGoals": 6,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "regular",
       "regularTime": {
@@ -4843,7 +4843,7 @@
     "status": "finished",
     "homeGoals": 1,
     "awayGoals": 0,
-    "updatedAt": "2026-12-06T12:11:25.878Z",
+    "updatedAt": null,
     "result": {
       "decidedBy": "extra_time",
       "regularTime": {

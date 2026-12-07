@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": "Mexico",
+    "name": "México",
     "code": "MEX",
     "confederation": "CONCACAF",
     "groupName": "A",
@@ -15,7 +15,7 @@
   },
   {
     "id": 2,
-    "name": "Sudafrica",
+    "name": "Sudáfrica",
     "code": "RSA",
     "confederation": "CAF",
     "groupName": "A",
@@ -57,7 +57,7 @@
   },
   {
     "id": 5,
-    "name": "Canada",
+    "name": "Canadá",
     "code": "CAN",
     "confederation": "CONCACAF",
     "groupName": "B",
@@ -141,7 +141,7 @@
   },
   {
     "id": 11,
-    "name": "Haiti",
+    "name": "Haití",
     "code": "HAI",
     "confederation": "CONCACAF",
     "groupName": "C",
@@ -211,7 +211,7 @@
   },
   {
     "id": 16,
-    "name": "Turquia",
+    "name": "Turquía",
     "code": "TUR",
     "confederation": "UEFA",
     "groupName": "D",
@@ -281,7 +281,7 @@
   },
   {
     "id": 21,
-    "name": "Paises Bajos",
+    "name": "Países Bajos",
     "code": "NED",
     "confederation": "UEFA",
     "groupName": "F",
@@ -295,7 +295,7 @@
   },
   {
     "id": 22,
-    "name": "Japon",
+    "name": "Japón",
     "code": "JPN",
     "confederation": "AFC",
     "groupName": "F",
@@ -323,7 +323,7 @@
   },
   {
     "id": 24,
-    "name": "Tunez",
+    "name": "Túnez",
     "code": "TUN",
     "confederation": "CAF",
     "groupName": "F",
@@ -337,7 +337,7 @@
   },
   {
     "id": 25,
-    "name": "Belgica",
+    "name": "Bélgica",
     "code": "BEL",
     "confederation": "UEFA",
     "groupName": "G",
@@ -365,7 +365,7 @@
   },
   {
     "id": 27,
-    "name": "Iran",
+    "name": "Irán",
     "code": "IRN",
     "confederation": "AFC",
     "groupName": "G",
@@ -393,7 +393,7 @@
   },
   {
     "id": 29,
-    "name": "Espana",
+    "name": "España",
     "code": "ESP",
     "confederation": "UEFA",
     "groupName": "H",
@@ -589,7 +589,7 @@
   },
   {
     "id": 43,
-    "name": "Uzbekistan",
+    "name": "Uzbekistán",
     "code": "UZB",
     "confederation": "AFC",
     "groupName": "K",
@@ -659,7 +659,7 @@
   },
   {
     "id": 48,
-    "name": "Panama",
+    "name": "Panamá",
     "code": "PAN",
     "confederation": "CONCACAF",
     "groupName": "L",

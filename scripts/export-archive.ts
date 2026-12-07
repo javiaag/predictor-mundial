@@ -77,6 +77,23 @@ const OPENFOOTBALL_NAMES: Record<string, string> = {
   Croacia: "Croatia",
 };
 
+/** Nombre para mostrar: la DB guardo los nombres sin tildes. */
+const DISPLAY_NAMES: Record<string, string> = {
+  Mexico: "México",
+  Sudafrica: "Sudáfrica",
+  Canada: "Canadá",
+  Haiti: "Haití",
+  Turquia: "Turquía",
+  "Paises Bajos": "Países Bajos",
+  Japon: "Japón",
+  Tunez: "Túnez",
+  Belgica: "Bélgica",
+  Iran: "Irán",
+  Espana: "España",
+  Uzbekistan: "Uzbekistán",
+  Panama: "Panamá",
+};
+
 const KNOCKOUT_ROUNDS: Record<string, FixtureStage> = {
   "Round of 32": "round_of_32",
   "Round of 16": "round_of_16",
@@ -246,9 +263,28 @@ function main() {
       status: "finished",
       homeGoals,
       awayGoals,
-      updatedAt: generatedAt,
+      updatedAt: null,
       result,
     });
+  }
+
+  // La jornada guardada en la DB no seguia el calendario real (habia "J1"
+  // jugadas despues de "J2"). Se recalcula por orden cronologico dentro de
+  // cada grupo: 2 partidos por jornada, y cada equipo juega una vez en cada una.
+  for (const groupName of new Set(fixtures.map((f) => f.groupName))) {
+    const groupFixtures = fixtures
+      .filter((f) => f.groupName === groupName)
+      .sort((a, b) => Date.parse(a.kickoffAt!) - Date.parse(b.kickoffAt!) || a.id - b.id);
+    if (groupFixtures.length !== 6) fail(`Grupo ${groupName}: ${groupFixtures.length} partidos`);
+    groupFixtures.forEach((f, i) => (f.matchday = Math.floor(i / 2) + 1));
+    for (const matchday of [1, 2, 3]) {
+      const teamsInMatchday = groupFixtures
+        .filter((f) => f.matchday === matchday)
+        .flatMap((f) => [f.homeTeamId, f.awayTeamId]);
+      if (new Set(teamsInMatchday).size !== 4) {
+        fail(`Grupo ${groupName}, jornada ${matchday}: algun equipo juega dos veces`);
+      }
+    }
   }
 
   // Eliminatorias: no existian en la DB (el cuadro no se conocia). Se usan
@@ -272,7 +308,7 @@ function main() {
       status: "finished",
       homeGoals,
       awayGoals,
-      updatedAt: generatedAt,
+      updatedAt: null,
       result,
     });
   }
@@ -320,8 +356,10 @@ function main() {
     fail("Hay fotos de torneo posteriores al primer partido");
   }
 
+  const displayTeams = teams.map((t) => ({ ...t, name: DISPLAY_NAMES[t.name] ?? t.name }));
+
   fs.mkdirSync(OUT_DIR, { recursive: true });
-  writeJson("teams.json", teams);
+  writeJson("teams.json", displayTeams);
   writeJson("fixtures.json", fixtures);
   writeJson("predictions.json", predictions);
   writeJson("predictions-history.json", history);
