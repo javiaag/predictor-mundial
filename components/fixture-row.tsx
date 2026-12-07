@@ -2,7 +2,14 @@ import Link from "next/link";
 import type { Fixture, Team } from "@/lib/data/types";
 import type { StoredPrediction } from "@/lib/db/repository";
 import { FixtureStatusBadge } from "@/components/fixture-status-badge";
-import { formatDateTime, formatPercent } from "@/lib/ui/format";
+import { VerdictBadge } from "@/components/verdict-badge";
+import { evaluateMatch, OUTCOME_LABELS } from "@/lib/evaluation/match";
+import {
+  formatDateTime,
+  formatFinalScore,
+  formatFixtureStage,
+  formatPercent,
+} from "@/lib/ui/format";
 
 interface FixtureRowProps {
   fixture: Fixture;
@@ -11,13 +18,16 @@ interface FixtureRowProps {
   prediction: StoredPrediction | null;
 }
 
-/** Fila de partido: jornada, estado y fecha a la izquierda; prediccion o resultado a la derecha. */
+/**
+ * Fila de partido: jornada o ronda, estado y fecha a la izquierda; a la
+ * derecha, prediccion previa frente a resultado real con su veredicto.
+ */
 export function FixtureRow({ fixture, home, away, prediction }: FixtureRowProps) {
   const isFinished =
     fixture.status === "finished" &&
     fixture.homeGoals !== null &&
     fixture.awayGoals !== null;
-  const topScoreline = prediction?.topScorelines?.[0];
+  const evaluation = evaluateMatch(fixture, prediction);
 
   return (
     <Link
@@ -27,7 +37,7 @@ export function FixtureRow({ fixture, home, away, prediction }: FixtureRowProps)
       <div className="flex flex-col gap-1.5">
         <div className="flex flex-wrap items-center gap-2">
           <span className="font-data text-xs text-muted-foreground">
-            J{fixture.matchday}
+            {fixture.matchday ? `J${fixture.matchday}` : formatFixtureStage(fixture.stage)}
           </span>
           <FixtureStatusBadge status={fixture.status} />
           {fixture.kickoffAt && (
@@ -43,15 +53,34 @@ export function FixtureRow({ fixture, home, away, prediction }: FixtureRowProps)
         </span>
       </div>
       {isFinished ? (
-        <div className="font-data text-right text-xs sm:text-sm">
-          {topScoreline && (
-            <p className="text-muted-foreground">
-              Prediccion: {topScoreline.home}-{topScoreline.away}
-            </p>
-          )}
+        <div className="flex flex-col items-end gap-1.5 font-data text-xs sm:text-sm">
           <p>
-            Resultado: {fixture.homeGoals}-{fixture.awayGoals}
+            {evaluation && (
+              <span className="text-muted-foreground">
+                Predicción {evaluation.predictedScoreline.home}-
+                {evaluation.predictedScoreline.away} ·{" "}
+              </span>
+            )}
+            Resultado {formatFinalScore(fixture)}
           </p>
+          {evaluation ? (
+            <div className="flex gap-1.5">
+              <VerdictBadge
+                hit={evaluation.outcomeHit}
+                label="1X2"
+                title={`Resultado más probable según el modelo: ${OUTCOME_LABELS[evaluation.predictedOutcome]}. Ocurrió: ${OUTCOME_LABELS[evaluation.actualOutcome]}.`}
+              />
+              <VerdictBadge
+                hit={evaluation.exactHit}
+                label="Exacto"
+                title="¿Acertó el marcador exacto más probable?"
+              />
+            </div>
+          ) : (
+            <span className="text-[10px] uppercase tracking-widest text-muted-foreground">
+              Sin predicción guardada
+            </span>
+          )}
         </div>
       ) : prediction ? (
         <div className="flex gap-4 font-data text-xs sm:text-sm">
@@ -62,7 +91,7 @@ export function FixtureRow({ fixture, home, away, prediction }: FixtureRowProps)
           <span>2: {formatPercent(prediction.outcome.awayWin)}</span>
         </div>
       ) : (
-        <span className="text-xs text-muted-foreground">Sin prediccion</span>
+        <span className="text-xs text-muted-foreground">Sin predicción</span>
       )}
     </Link>
   );

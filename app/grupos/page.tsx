@@ -8,8 +8,6 @@ import { SectionHeading } from "@/components/section-heading";
 import { ProbabilityBar } from "@/components/probability-bar";
 import { FadeIn } from "@/components/fade-in";
 
-export const dynamic = "force-dynamic";
-
 export default async function GruposPage() {
   const groups = await getGroupNames();
   const teams = await getAllTeams();

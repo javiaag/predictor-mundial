@@ -9,8 +9,6 @@ import { StatValue } from "@/components/stat-value";
 import { FadeIn } from "@/components/fade-in";
 import { formatDateTime, formatDecimal, formatPercent } from "@/lib/ui/format";
 
-export const dynamic = "force-dynamic";
-
 export default async function Home() {
   const teams = await getAllTeams();
   const teamsById = new Map(teams.map((t) => [t.id, t]));
@@ -31,16 +29,16 @@ export default async function Home() {
             Mundial 2026 // Modelo predictivo
           </p>
           <h1 className="mt-4 text-4xl font-bold uppercase leading-[0.95] tracking-tight sm:text-6xl lg:text-7xl">
-            Asi predice la IA el Mundial
+            Así predice la IA el Mundial
           </h1>
           <p className="mt-4 max-w-2xl text-sm text-muted-foreground sm:text-base">
-            Simulacion propia (Poisson + Monte Carlo, 10.000 iteraciones) sobre
+            Simulación propia (Poisson + Monte Carlo, 10.000 iteraciones) sobre
             los 72 partidos de fase de grupos y el bracket completo de
-            eliminacion directa.
+            eliminación directa.
           </p>
           {lastUpdated && (
             <p className="mt-6 font-data text-[10px] uppercase tracking-widest text-muted-foreground">
-              Ultima actualizacion: {lastUpdated} (hora espanola)
+              Última actualización: {lastUpdated} (hora española)
             </p>
           )}
 
@@ -48,7 +46,7 @@ export default async function Home() {
             <div className="mt-8 flex flex-wrap items-end gap-8 border border-border bg-card p-6">
               <StatValue
                 value={formatPercent(champion.championProb)}
-                label={`Prob. de campeon: ${championTeam.name}`}
+                label={`Prob. de campeón: ${championTeam.name}`}
                 accent
               />
               <StatValue value={String(teams.length)} label="Selecciones simuladas" />
@@ -62,8 +60,8 @@ export default async function Home() {
         <section className="mt-12">
           <SectionHeading
             index="01"
-            title="Campeon proyectado"
-            description="Top 10 por probabilidad de titulo"
+            title="Campeón proyectado"
+            description="Top 10 por probabilidad de título"
           />
           <div className="mt-6 flex flex-col gap-3">
             {top10.map((snap, i) => {
@@ -81,8 +79,8 @@ export default async function Home() {
             })}
             {top10.length === 0 && (
               <p className="text-sm text-muted-foreground">
-                Todavia no hay datos. Corre pnpm cron:run para generar la
-                primera simulacion.
+                Todavía no hay datos. Corre pnpm cron:run para generar la
+                primera simulación.
               </p>
             )}
           </div>
@@ -94,8 +92,8 @@ export default async function Home() {
           <section className="mb-10 mt-12">
             <SectionHeading
               index="02"
-              title="Bota de oro proyectada"
-              description="Top 10 por probabilidad de maximo goleador"
+              title="Bota de Oro proyectada"
+              description="Top 10 por probabilidad de máximo goleador"
             />
             <div className="mt-6 flex flex-col gap-3">
               {goldenBoot.map((g, i) => {

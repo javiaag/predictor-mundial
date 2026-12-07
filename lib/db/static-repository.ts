@@ -55,7 +55,9 @@ export async function getFixtureById(id: number): Promise<Fixture | null> {
 }
 
 export async function getFixturesByGroup(groupName: string): Promise<Fixture[]> {
-  return FIXTURES.filter((f) => f.groupName === groupName);
+  return FIXTURES.filter((f) => f.groupName === groupName).sort(
+    (a, b) => (a.kickoffAt ?? "").localeCompare(b.kickoffAt ?? "") || a.id - b.id
+  );
 }
 
 /** Prediccion previa al partido (null en eliminatorias). */

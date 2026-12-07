@@ -1,16 +1,20 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
+  getAllFixtures,
   getFixtureById,
   getLatestPredictionByFixture,
   getTeamById,
 } from "@/lib/db/static-repository";
+import type { Fixture, Team } from "@/lib/data/types";
 import { SectionHeading } from "@/components/section-heading";
 import { ProbabilityBar } from "@/components/probability-bar";
 import { StatValue } from "@/components/stat-value";
 import { ScorelineGrid } from "@/components/scoreline-grid";
 import { FadeIn } from "@/components/fade-in";
 import { FixtureStatusBadge } from "@/components/fixture-status-badge";
+import { VerdictBadge } from "@/components/verdict-badge";
+import { evaluateMatch, OUTCOME_LABELS } from "@/lib/evaluation/match";
 import {
   formatDateTime,
   formatDecimal,
@@ -18,7 +22,65 @@ import {
   formatPercent,
 } from "@/lib/ui/format";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const fixtures = await getAllFixtures();
+  return fixtures.map((f) => ({ id: String(f.id) }));
+}
+
+/** Goles reales del partido, por equipo y en orden de minuto. */
+function MatchGoals({ fixture, home, away }: { fixture: Fixture; home: Team; away: Team }) {
+  const goals = fixture.result?.goals ?? [];
+  // "45+3" va despues de "45" y antes de "46".
+  const minuteValue = (m: string) => {
+    const [base, added = "0"] = m.split("+");
+    return Number(base) + Number(added) / 100;
+  };
+  const sorted = [...goals].sort((a, b) => minuteValue(a.minute) - minuteValue(b.minute));
+
+  return (
+    <div className="mt-6 grid gap-6 sm:grid-cols-2">
+      {[home, away].map((team) => {
+        const teamGoals = sorted.filter((g) => g.teamId === team.id);
+        return (
+          <div key={team.id} className="flex flex-col gap-2">
+            <p className="font-data text-xs uppercase tracking-widest text-muted-foreground">
+              {team.name}
+            </p>
+            {teamGoals.length === 0 ? (
+              <p className="text-sm text-muted-foreground">Sin goles</p>
+            ) : (
+              <ul className="flex flex-col gap-1.5">
+                {teamGoals.map((g, i) => (
+                  <li key={`${g.name}-${g.minute}-${i}`} className="flex gap-3 text-sm">
+                    <span className="font-data w-12 shrink-0 text-primary">{g.minute}&apos;</span>
+                    <span>
+                      {g.name}
+                      {g.penalty && <span className="text-muted-foreground"> (pen.)</span>}
+                      {g.ownGoal && <span className="text-muted-foreground"> (p.p.)</span>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/** Etiqueta del resultado real con el detalle de prorroga y penaltis. */
+function resultLabel(fixture: Fixture): string {
+  const r = fixture.result;
+  if (!r || r.decidedBy === "regular") return "Resultado real";
+  const at90 = `90 min: ${r.regularTime.home}-${r.regularTime.away}`;
+  if (r.decidedBy === "penalties" && r.penalties) {
+    return `Resultado real · ${at90} · Penaltis: ${r.penalties.home}-${r.penalties.away}`;
+  }
+  return `Resultado real tras prórroga · ${at90}`;
+}
 
 export default async function PartidoPage({
   params,
@@ -38,7 +100,8 @@ export default async function PartidoPage({
     fixture.status === "finished" &&
     fixture.homeGoals !== null &&
     fixture.awayGoals !== null;
-  const topScoreline = prediction?.topScorelines?.[0];
+  const evaluation = evaluateMatch(fixture, prediction);
+  const actual = evaluation?.actualOutcome;
 
   return (
     <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-16">
@@ -57,25 +120,65 @@ export default async function PartidoPage({
           </div>
           <p className="mt-1 font-data text-xs uppercase tracking-widest text-muted-foreground">
             {formatFixtureStage(fixture.stage)}
-            {fixture.matchday ? ` - Jornada ${fixture.matchday}` : ""}
+            {fixture.matchday ? ` · Jornada ${fixture.matchday}` : ""}
             {fixture.kickoffAt
-              ? ` · ${formatDateTime(fixture.kickoffAt)} (hora espanola)`
+              ? ` · ${formatDateTime(fixture.kickoffAt)} (hora española)`
               : ""}
+            {fixture.venue ? ` · ${fixture.venue}` : ""}
           </p>
           <h1 className="mt-3 text-3xl font-bold uppercase leading-tight tracking-tight sm:text-5xl">
             {home.name} <span className="text-muted-foreground">vs</span>{" "}
             {away.name}
           </h1>
+
           {isFinished && (
-            <p className="mt-3 font-data text-sm text-foreground sm:text-base">
-              {topScoreline && (
-                <span className="text-muted-foreground">
-                  Prediccion: {topScoreline.home}-{topScoreline.away} ·{" "}
-                </span>
+            <div className="mt-6 border border-border bg-card p-5">
+              <div className="flex flex-wrap items-end gap-8">
+                {evaluation && (
+                  <StatValue
+                    value={`${evaluation.predictedScoreline.home}-${evaluation.predictedScoreline.away}`}
+                    label="Predicción previa (marcador más probable)"
+                  />
+                )}
+                <StatValue
+                  value={`${fixture.homeGoals}-${fixture.awayGoals}`}
+                  label={resultLabel(fixture)}
+                  accent
+                />
+              </div>
+              {evaluation ? (
+                <>
+                  <div className="mt-5 flex flex-wrap gap-2">
+                    <VerdictBadge
+                      hit={evaluation.outcomeHit}
+                      label={`1X2 · Predijo ${OUTCOME_LABELS[evaluation.predictedOutcome]}`}
+                    />
+                    <VerdictBadge
+                      hit={evaluation.exactHit}
+                      label={
+                        evaluation.actualScorelineRank
+                          ? `Marcador · El real era su opción n.º ${evaluation.actualScorelineRank}`
+                          : "Marcador · El real no estaba en su top 5"
+                      }
+                    />
+                  </div>
+                  <p className="mt-4 text-xs text-muted-foreground sm:text-sm">
+                    El modelo dio un{" "}
+                    <span className="font-data text-foreground">
+                      {formatPercent(evaluation.probOfActualOutcome)}
+                    </span>{" "}
+                    de probabilidad a lo que ocurrió ({OUTCOME_LABELS[evaluation.actualOutcome]}).
+                  </p>
+                </>
+              ) : (
+                <p className="mt-4 text-xs text-muted-foreground sm:text-sm">
+                  Sin predicción guardada: las predicciones se generaron antes del
+                  torneo, cuando aún no se conocían los cruces de eliminatorias.
+                </p>
               )}
-              Resultado: {fixture.homeGoals}-{fixture.awayGoals}
-            </p>
+            </div>
           )}
+
           {prediction && (
             <div className="mt-6 flex flex-wrap gap-8">
               <StatValue
@@ -94,10 +197,12 @@ export default async function PartidoPage({
       </FadeIn>
 
       {!prediction ? (
-        <p className="mt-10 text-sm text-muted-foreground">
-          Todavia no hay prediccion para este partido. Corre pnpm cron:run
-          para generarla.
-        </p>
+        isFinished && (
+          <div className="mt-10 pb-16">
+            <SectionHeading index="01" title="Goles del partido" />
+            <MatchGoals fixture={fixture} home={home} away={away} />
+          </div>
+        )
       ) : (
         <div className="mt-10 flex flex-col gap-12 pb-16">
           <FadeIn delay={0.05}>
@@ -108,17 +213,20 @@ export default async function PartidoPage({
                   label="Gana local"
                   sublabel={home.name}
                   value={prediction.outcome.homeWin}
+                  highlight={actual === "home"}
                 />
                 <ProbabilityBar
                   label="Empate"
                   value={prediction.outcome.draw}
                   tone="muted"
+                  highlight={actual === "draw"}
                 />
                 <ProbabilityBar
                   label="Gana visitante"
                   sublabel={away.name}
                   value={prediction.outcome.awayWin}
                   tone="info"
+                  highlight={actual === "away"}
                 />
               </div>
             </section>
@@ -154,16 +262,16 @@ export default async function PartidoPage({
               <SectionHeading index="03" title="Goles" />
               <div className="mt-6 flex flex-col gap-3">
                 <ProbabilityBar
-                  label="Mas de 1.5"
+                  label="Más de 1.5"
                   value={prediction.overUnder.line15.over}
                 />
                 <ProbabilityBar
-                  label="Mas de 2.5"
+                  label="Más de 2.5"
                   value={prediction.overUnder.line25.over}
                   tone="info"
                 />
                 <ProbabilityBar
-                  label="Mas de 3.5"
+                  label="Más de 3.5"
                   value={prediction.overUnder.line35.over}
                   tone="warning"
                 />
@@ -184,14 +292,17 @@ export default async function PartidoPage({
                 description="Top 5"
               />
               <div className="mt-6">
-                <ScorelineGrid scorelines={prediction.topScorelines} />
+                <ScorelineGrid
+                  scorelines={prediction.topScorelines}
+                  actual={evaluation?.actualScoreline}
+                />
               </div>
             </section>
           </FadeIn>
 
           <FadeIn delay={0.25}>
             <section>
-              <SectionHeading index="05" title="Porteria en cero" />
+              <SectionHeading index="05" title="Portería a cero" />
               <div className="mt-6 flex flex-col gap-3">
                 <ProbabilityBar
                   label="Local no recibe"
@@ -228,7 +339,7 @@ export default async function PartidoPage({
               </div>
               <div className="mt-6 flex flex-col gap-3">
                 <ProbabilityBar
-                  label={`Mas de ${prediction.cards.overUnder.line}`}
+                  label={`Más de ${prediction.cards.overUnder.line}`}
                   value={prediction.cards.overUnder.over}
                 />
               </div>
@@ -237,17 +348,17 @@ export default async function PartidoPage({
 
           <FadeIn delay={0.35}>
             <section>
-              <SectionHeading index="07" title="Corners" />
+              <SectionHeading index="07" title="Córners" />
               <div className="mt-6 flex flex-wrap gap-8">
                 <StatValue
                   value={formatDecimal(prediction.corners.expectedTotalCorners, 1)}
-                  label="Corners totales esperados"
+                  label="Córners totales esperados"
                   accent
                 />
               </div>
               <div className="mt-6 flex flex-col gap-3">
                 <ProbabilityBar
-                  label={`Mas de ${prediction.corners.line}`}
+                  label={`Más de ${prediction.corners.line}`}
                   value={prediction.corners.over}
                   tone="info"
                 />
@@ -291,8 +402,25 @@ export default async function PartidoPage({
             </FadeIn>
           )}
 
+          {isFinished && (
+            <FadeIn delay={0.45}>
+              <section>
+                <SectionHeading
+                  index={
+                    prediction.scorers.home.length > 0 || prediction.scorers.away.length > 0
+                      ? "09"
+                      : "08"
+                  }
+                  title="Goles reales"
+                />
+                <MatchGoals fixture={fixture} home={home} away={away} />
+              </section>
+            </FadeIn>
+          )}
+
           <p className="font-data text-[10px] uppercase tracking-widest text-muted-foreground">
-            Calculado: {formatDateTime(prediction.createdAt)} (hora espanola)
+            Predicción guardada: {formatDateTime(prediction.createdAt)} (hora
+            española), antes del inicio del partido
           </p>
         </div>
       )}

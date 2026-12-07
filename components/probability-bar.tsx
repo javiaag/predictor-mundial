@@ -6,6 +6,8 @@ interface ProbabilityBarProps {
   value: number;
   sublabel?: string;
   tone?: "primary" | "info" | "warning" | "danger" | "muted";
+  /** Marca la fila como lo que ocurrio en realidad (archivo del Mundial). */
+  highlight?: boolean;
   className?: string;
 }
 
@@ -23,6 +25,7 @@ export function ProbabilityBar({
   value,
   sublabel,
   tone = "primary",
+  highlight = false,
   className,
 }: ProbabilityBarProps) {
   const pct = Math.max(0, Math.min(1, value)) * 100;
@@ -33,7 +36,13 @@ export function ProbabilityBar({
   return (
     <div className={cn("flex items-center gap-3", className)}>
       <div className="w-28 shrink-0 sm:w-40">
-        <p className="truncate text-xs uppercase tracking-wider text-muted-foreground sm:text-sm">
+        <p
+          className={cn(
+            "truncate text-xs uppercase tracking-wider sm:text-sm",
+            highlight ? "text-foreground" : "text-muted-foreground"
+          )}
+        >
+          {highlight && <span className="mr-1.5 text-primary">●</span>}
           {label}
         </p>
         {sublabel && (

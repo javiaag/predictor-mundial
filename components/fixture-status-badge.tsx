@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 import type { FixtureStatus } from "@/lib/data/types";
 
 const STATUS_LABELS: Record<FixtureStatus, string> = {
-  scheduled: "Proximo",
+  scheduled: "Próximo",
   live: "En vivo",
   finished: "Finalizado",
 };

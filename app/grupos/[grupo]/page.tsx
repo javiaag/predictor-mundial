@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import {
   getFixturesByGroup,
+  getGroupNames,
   getLatestPredictions,
   getLatestTournamentSnapshots,
   getTeamsByGroup,
@@ -10,7 +11,12 @@ import { ProbabilityBar } from "@/components/probability-bar";
 import { FixtureRow } from "@/components/fixture-row";
 import { FadeIn } from "@/components/fade-in";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const groups = await getGroupNames();
+  return groups.map((g) => ({ grupo: g.toLowerCase() }));
+}
 
 export default async function GrupoPage({
   params,
@@ -43,7 +49,7 @@ export default async function GrupoPage({
       <SectionHeading
         index={`Grupo ${groupName}`}
         title="Tabla proyectada"
-        description="Probabilidad de avanzar y de ser campeon"
+        description="Probabilidad de avanzar y de ser campeón"
       />
 
       <div className="mt-6 flex flex-col gap-4">
@@ -72,7 +78,7 @@ export default async function GrupoPage({
                   value={snapshot?.groupAdvanceProb ?? 0}
                 />
                 <ProbabilityBar
-                  label="Campeon"
+                  label="Campeón"
                   value={snapshot?.championProb ?? 0}
                   tone="info"
                 />
@@ -86,7 +92,7 @@ export default async function GrupoPage({
         <SectionHeading
           index="//"
           title="Partidos"
-          description={`Jornadas del grupo ${groupName} · Horarios en hora espanola`}
+          description={`Jornadas del grupo ${groupName} · Horarios en hora española`}
         />
         <div className="mt-6 flex flex-col gap-2">
           {groupFixtures.map((fixture) => (

@@ -5,7 +5,7 @@ export function DisclaimerBanner() {
       data-capture-hide
       className="border-b border-border bg-secondary/40 px-4 py-1.5 text-center text-[10px] uppercase tracking-wider text-muted-foreground sm:text-xs"
     >
-      Analisis estadistico de entretenimiento. No es asesoria de apuestas.
+      Análisis estadístico de entretenimiento. No es asesoría de apuestas.
     </div>
   );
 }
