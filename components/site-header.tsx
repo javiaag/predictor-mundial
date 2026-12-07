@@ -5,6 +5,7 @@ const NAV_LINKS = [
   { href: "/grupos", label: "Grupos" },
   { href: "/partidos", label: "Partidos" },
   { href: "/proyeccion", label: "Proyección" },
+  { href: "/balance", label: "Balance" },
 ];
 
 /** Barra superior fija, estilo lower-third de transmision. Se oculta en modo captura. */
@@ -21,7 +22,7 @@ export function SiteHeader() {
         >
           Mundial 2026 <span className="text-primary">{"// IA"}</span>
         </Link>
-        <nav className="flex gap-4 overflow-x-auto text-xs uppercase tracking-widest text-muted-foreground sm:gap-6 sm:text-sm">
+        <nav className="flex flex-wrap gap-x-4 gap-y-1 text-xs uppercase tracking-widest text-muted-foreground sm:gap-6 sm:text-sm">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}
