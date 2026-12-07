@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
+import { ArchiveBanner } from "@/components/archive-banner";
 import { DisclaimerBanner } from "@/components/disclaimer-banner";
 import { CaptureModeToggle } from "@/components/capture-mode-toggle";
 
@@ -18,7 +19,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Predictor Mundial 2026 | IA",
   description:
-    "Asi predice la IA el Mundial 2026: probabilidades de resultado, goles, tarjetas, goleadores y corners para cada partido.",
+    "Así predijo la IA el Mundial 2026: probabilidades de resultado, goles, tarjetas, goleadores y córners de cada partido, frente a lo que pasó de verdad.",
 };
 
 export default function RootLayout({
@@ -32,6 +33,7 @@ export default function RootLayout({
       className={`dark ${geistSans.variable} ${geistMono.variable}`}
     >
       <body className="antialiased">
+        <ArchiveBanner />
         <DisclaimerBanner />
         <SiteHeader />
         {children}
